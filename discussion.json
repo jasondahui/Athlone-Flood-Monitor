@@ -1,64 +1,68 @@
 {
-  "issued": "2026-11-28T01:20-08:00",
-  "next": "Saturday around midday, or sooner if a second model picks up a heavy Sunday burst or NWS issues a rain or flood product for the Peninsula",
-  "headline": "The new HRRR run shows one isolated downpour near 0.40 in around 12 to 1 PM Sunday, but no other independent model supports it; expect a steady light-to-moderate soaking Sunday with street flooding unlikely, channel at base flow.",
+  "issued": "2026-11-28T07:20-08:00",
+  "next": "Saturday evening, or sooner if any model brings back a heavy Sunday burst or NWS issues a rain or flood product for the Peninsula",
+  "headline": "The isolated HRRR downpour for Sunday midday is gone from the new run; all models now agree on a light, beneficial rain Sunday afternoon and evening with street flooding not expected and the channel at base flow.",
   "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "up",
-      "text": "HRRR wettest 3 hours jumped from 0.02 to 0.40 in, all in one hour (12 to 1 PM Sunday). Other models barely moved, so treat it as a possible shower cell, not a trend."
+      "dir": "down",
+      "text": "HRRR wettest 3 hours fell from 0.40 to 0.03 in; the noon Sunday shower cell flagged overnight is gone. GFS dropped the same way. Sunday now looks like plain light rain."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours: HRRR 0.40, GFS 0.40 (tracks HRRR hour for hour), RRFS 0.10, ECMWF 0.09, NBM 0.06 in. HRRR is the outlier; storm totals 0.28 to 0.55 in."
+      "text": "Wettest 3 hours: ECMWF 0.12, RRFS 0.10, NBM 0.08, HRRR 0.03, GFS 0.03 in. Good agreement on light amounts; storm totals 0.05 to 0.26 in through Monday night."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Rating card consensus about 0.10 in (middle of HRRR 0.40 x 1.25 = 0.50, RRFS 0.10, NBM 0.06): none. Water in the street would need the HRRR cell to verify and stall overhead."
+      "text": "Rating card consensus about 0.08 in (middle of HRRR 0.03 x 1.25 = 0.04, RRFS 0.10, NBM 0.08): none. Water in the street would need a heavy shower cell that no model now shows."
     },
     {
       "type": "timing",
-      "text": "Dry Saturday. Light rain from about 7 AM Sunday; possible HRRR downpour 12:15 to 1 PM; broader models peak 1 to 7 PM Sunday. A brief shower around midnight, then light rain Monday."
+      "text": "Dry Saturday. Light rain from late Sunday morning, heaviest about 2 to 7 PM (ECMWF, NBM), with RRFS hinting at a brief 0.07 in shower around 9 PM. Light rain lingers into Monday."
     },
     {
       "type": "tide",
-      "text": "Sunday's 7.9 ft high at 3:33 PM is modeled near 9.4 ft (about 1.6 ft surge) and overlaps the afternoon rain. Channel at Alameda 0.12 ft, far below Monitoring 3.18 ft."
+      "text": "Sunday's 7.9 ft high at 3:33 PM is modeled near 9.5 ft (about 1.6 ft surge) during the rain, but rain is too light to matter. Channel at Alameda 0.12 ft vs Monitoring 3.18 ft."
     },
     {
       "type": "action",
-      "text": "Clear leaves from street drain grates and yard drains Saturday. No need to move cars. If a heavy cell hits around noon Sunday, snap timestamped photos of the street."
+      "text": "Clear leaves from street drain grates and yard drains today. No need to move cars. Stay off low shoreline paths around the afternoon high tides."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "Upper-level ridging keeps Saturday dry and warm; NWS forecasts Redwood City near 71, a degree short of the date's record. A low tracking along the Northern California coast clips the Bay Area Sunday into Monday. NWS San Francisco (12:22 AM Saturday) raised rain totals from yesterday: 0.25 to 0.5 in for most of the Bay Area outside the North Bay and mountains, which it calls beneficial with only nuisance ponding on roads and in low spots. Gusts of 25 to 35 mph Sunday. NWS also mentions the potential for isolated thunderstorms outside the North Bay Sunday afternoon, with lower confidence than in the North Bay. Another system Tuesday into early Wednesday is expected to bring up to 0.25 in to most of the Bay Area; it is just beyond this 72-hour window."
+      "text": "Upper-level ridging keeps Saturday dry and warm; NWS forecasts Redwood City near 71, a degree short of the date's record. A low tracking along the Northern California coast clips the Bay Area Sunday into Monday, with the main moisture aimed at the North Bay. NWS San Francisco (4:22 AM Saturday; forecast sections from 12:08 AM) expects 0.25 to 0.5 in for most of the Bay Area outside the North Bay and mountains, calling it beneficial with only nuisance ponding on roads and in low spots, plus gusts of 25 to 35 mph Sunday. NWS gives a 10 to 20 percent chance of thunderstorms in the North Bay Sunday and only isolated potential elsewhere, with lower confidence outside the North Bay. Another system Tuesday into early Wednesday may bring up to 0.25 in to most of the Bay Area, focused on the Central Coast; its heaviest part falls at the edge of or beyond this 72-hour window."
     },
     {
       "title": "Model trends",
-      "text": "From 1 AM Saturday to 1 AM Tuesday, wettest 3 hours / storm total (changes since 7:25 PM Friday):\n• HRRR (11 PM run, ends 10 PM Sunday): 0.40 / 0.47 in, nearly all in 12 to 1 PM Sunday (up from 0.02 / 0.03 in). The 15-minute HRRR puts about 0.10 in in each quarter hour from 12:15 to 1 PM, with zeros before and after.\n• GFS: 0.40 / 0.55 in, the same 0.40 in hour as HRRR, matching it nearly hour for hour through Sunday evening, so it is not independent support (up from 0.14 / 0.23 in).\n• RRFS (4 PM run): 0.10 / 0.28 in, about 3 to 6 PM Sunday, plus a 0.06 in hour around midnight (up slightly from 0.08 / 0.14 in).\n• ECMWF: 0.09 / 0.32 in, about 1 to 4 PM Sunday (down from 0.24 / 0.52 in).\n• NBM: 0.06 / 0.30 in, light and steady, about 4 to 7 PM Sunday (up slightly from 0.04 / 0.20 in).\n\nThe HRRR spike is a single isolated hour with dry hours on both sides, and none of RRFS, ECMWF or NBM shows anything above 0.06 in in any hour. That pattern looks like a convective shower cell that HRRR happened to place over the street, which fits the NWS mention of isolated afternoon thunderstorms but is a low-confidence detail. It sits just under the 0.40 in one-hour Yellow trigger. HRRR has under-forecast big local bursts before, so a cell like this can't be ruled out, but where it lands is close to a coin toss at this range. The broader picture is a steadier, beneficial soaking of roughly a third to a half inch."
+      "text": "From 7 AM Saturday to 7 AM Tuesday, wettest 3 hours / storm total (changes since 1:20 AM Saturday):\n• HRRR (5 AM run, ends 4 AM Monday): 0.03 / 0.05 in, about 11 AM to 2 PM Sunday, no hour above 0.02 in (down from 0.40 / 0.47 in). The 15-minute HRRR shows only scattered sprinkles Sunday from about 11 AM to 5 PM.\n• GFS: 0.03 / 0.09 in, again tracking HRRR hour for hour through Sunday (down from 0.40 / 0.55 in).\n• RRFS (10 PM Friday run): 0.10 / 0.14 in, about 7 to 10 PM Sunday, nearly all in one 0.07 in hour around 9 PM (little change from 0.10 / 0.28 in, but later).\n• ECMWF: 0.12 / 0.26 in, about 2 to 5 PM Sunday (up slightly from 0.09 / 0.32 in).\n• NBM: 0.08 / 0.22 in, about 4 to 7 PM Sunday (up slightly from 0.06 / 0.30 in).\n\nThe overnight HRRR spike was a single isolated hour that no independent model supported, and the new run dropped it, as expected for a low-confidence shower cell. All five models now sit between 0.03 and 0.12 in for their hardest 3 hours, far below the 0.71 in Yellow (garage) threshold and well short of the 0.40 in one-hour trigger. Model totals (0.05 to 0.26 in) run at or below the low end of the NWS 0.25 to 0.5 in range; ECMWF is closest to NWS."
     },
     {
       "title": "Tide and the channel",
-      "text": "NOAA's Bay model (run ends 7 PM Sunday) has Redwood City highs running 1.4 to 1.6 ft above predictions: Saturday 8.6 ft at 2:27 PM modeled near 10.0 ft, Sunday 7.2 ft at 4:49 AM modeled near 8.8 ft, and Sunday 7.9 ft at 3:33 PM modeled near 9.4 ft. That Sunday afternoon high overlaps the ECMWF and RRFS peaks, and the possible HRRR cell falls on the rising tide a couple of hours before it, which would slow channel drainage if heavy rain did hit. The NWS Coastal Flood Advisory for Bayshore locations runs until 5 PM Sunday; NWS lists moderate coastal flooding into the weekend as a key message. It affects the shoreline and tidal sloughs, not Athlone Terrace directly.\n\nChannel at Alameda de las Pulgas: 0.12 ft at 1 AM, flat between 0.10 and 0.13 ft for the past day (Monitoring 3.18 ft). Upstream of Caltrain: no reading since 5:13 PM Friday, when it was 0.07 ft (Monitoring 2.8 ft) with no rain at its gauge in the previous 24 hours."
+      "text": "NOAA's Bay model (run ends 1 AM Monday) has Redwood City highs running about 1.4 to 1.6 ft above predictions: Saturday 8.6 ft at 2:27 PM modeled near 9.9 ft, Sunday 7.2 ft at 4:49 AM modeled near 8.7 ft, and Sunday 7.9 ft at 3:33 PM modeled near 9.5 ft. That Sunday afternoon high overlaps the ECMWF and NBM peak, but with rain this light the slower channel drainage should not matter on the street. The NWS Coastal Flood Advisory for Bayshore locations was reissued at 5:44 AM and runs until 5 PM Sunday, with up to 1.7 ft of inundation possible in low-lying areas near shorelines and tidal waterways. It affects the shoreline and tidal sloughs, not Athlone Terrace directly.\n\nChannel at Alameda de las Pulgas: 0.12 ft at 7 AM, flat between 0.10 and 0.13 ft for the past day (Monitoring 3.18 ft). Upstream of Caltrain: 0.07 ft at 5:13 AM (Monitoring 2.8 ft), no rain at its gauge in the past 24 hours."
+    },
+    {
+      "title": "Current observations",
+      "text": "Dry. No rain at the county gauge upstream of Caltrain in the past 24 hours, and the channel is at base flow at both gauges. NWS notes high clouds over the Bay Area this morning ahead of Sunday's system."
     },
     {
       "title": "Uncertainty",
-      "text": "The main question is whether Sunday brings any short, heavy convective cell to the mid-Peninsula. Only HRRR (and the GFS blend, which tracks it) shows one, so confidence is low. If the next HRRR runs keep a 0.3 in-plus hour near the street, or RRFS picks one up, the rating could move toward sidewalk or yard ponding for an hour, especially if it coincides with the surge-boosted afternoon tide. If the cell disappears, Sunday is a routine soaking."
+      "text": "Confidence is good that Sunday is a light rain event for the mid-Peninsula. The remaining question is whether an isolated afternoon shower or thunderstorm, which NWS mentions as possible outside the North Bay with low confidence, pops up nearby; no model run in this snapshot places one over the street. RRFS is the only model with a sharper hour (about 0.07 in Sunday evening), and its run is older. If a later run brings back a 0.3 in-plus hour, this page will update."
     },
     {
       "title": "What to do",
-      "text": "• Saturday is the day to clear leaves from street drain grates and yard drains before Sunday's rain.\n• No need to move cars out of the cul-de-sac for this one.\n• Around noon to 2 PM Sunday, if a heavy downpour does hit, take timestamped photos of the street and the grates; don't walk or drive through moving water.\n• Stay off the Bay shore and low shoreline paths around the midday high tides through Sunday.\n• This page will update by midday Saturday, sooner if the burst strengthens or shows up in more models."
+      "text": "• Today is a good time to clear leaves from street drain grates and yard drains before Sunday's rain.\n• No need to move cars out of the cul-de-sac.\n• Stay off the Bay shore and low shoreline paths around the afternoon high tides through Sunday.\n• Secure loose items ahead of Sunday's 25 to 35 mph gusts.\n• This page will update Saturday evening, sooner if the forecast strengthens."
     }
   ],
   "sources": [
-    "Snapshot fetched 1:18 AM Sat Nov 28 (a few minutes old when written; refreshed by a manual run because the hourly snapshot was 3 hours old): HRRR (11 PM run, ends 10 PM Sun), RRFS (4 PM run), NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends 11:45 PM Sun)",
-    "NWS San Francisco Area Forecast Discussion 12:22 AM Sat Nov 28",
-    "NWS alerts: Coastal Flood Advisory (2:53 PM Fri, until 5 PM Sun)",
-    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 7 PM Sun)",
-    "County gauge feed read 1:10 AM (Atherton Channel at Alameda de las Pulgas 1:00 AM; upstream of Caltrain stage and rain gauge 5:13 PM Fri)",
+    "Snapshot fetched 7:17 AM Sat Nov 28 (minutes old when written; refreshed by a manual run because the hourly snapshot was over 3 hours old): HRRR (5 AM run, ends 4 AM Mon), RRFS (10 PM Fri run), NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends 11:45 PM Sun)",
+    "NWS San Francisco Area Forecast Discussion 4:22 AM Sat Nov 28",
+    "NWS alerts: Coastal Flood Advisory (5:44 AM Sat, until 5 PM Sun)",
+    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 1 AM Mon)",
+    "County gauge feed read 7:10 AM (Atherton Channel at Alameda de las Pulgas 7:00 AM; upstream of Caltrain stage and rain gauge 5:13 AM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
