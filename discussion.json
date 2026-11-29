@@ -1,68 +1,68 @@
 {
-  "issued": "2026-11-29T04:20-08:00",
-  "next": "Sunday early afternoon, or sooner if HRRR brings back a heavy Sunday evening hour, RRFS or NBM pick up the Monday morning cell, or NWS issues a warning for the Peninsula",
-  "headline": "HRRR dropped its 0.80 in Sunday evening hour; its only heavy hour is now 0.41 in from 5 to 6 AM Monday, still unsupported by other models, so the consensus stays at light to moderate rain for the street with the frontal band Sunday evening the main thing to watch.",
+  "issued": "2026-11-29T07:20-08:00",
+  "next": "Sunday evening, or sooner if HRRR's Monday night band grows, RRFS or NBM pick it up, or NWS issues a warning for the Peninsula",
+  "headline": "HRRR's heavy hours moved from Monday morning to Monday night (0.42 in from 8 to 11 PM) while the new RRFS run backed off Sunday's band, so the consensus is down to 0.13 in and the street should stay dry of flooding; Monday night on a falling tide is the stretch to watch.",
   "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "HRRR wettest 3 hours fell from 0.81 to 0.41 in: the 6 to 7 PM Sunday cell is gone from the 2 AM run. NBM also eased, 0.22 to 0.11 in."
+      "dir": "shift",
+      "text": "HRRR's 0.41 in Monday-morning cell is gone; the 5 AM run puts its wettest 3 hours (0.42 in) at 8 to 11 PM Monday instead. New RRFS run fell from 0.19 to 0.06 in."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours: HRRR 0.41, GFS 0.41 (a copy of HRRR), RRFS 0.19, ECMWF 0.18, NBM 0.11 in. HRRR's lone Monday 5 to 6 AM hour is the outlier; no other model has it."
+      "text": "Wettest 3 hours: HRRR 0.42, GFS 0.42 (tracks HRRR), NBM 0.13, ECMWF 0.11, RRFS 0.06 in. HRRR is the lone outlier; no other model has rain Monday night."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Rating card consensus 0.19 in (middle of HRRR 0.41 x 1.25 = 0.51, RRFS 0.19, NBM 0.11): none. Yellow would take about 0.71 in in 3 hours or a measured 0.40 in hour."
+      "text": "Rating card consensus 0.13 in (middle of HRRR 0.42 x 1.25 = 0.52, NBM 0.13, RRFS 0.06): none. Yellow would take about 0.71 in in 3 hours or a measured 0.40 in hour."
     },
     {
       "type": "timing",
-      "text": "Showers through Sunday; main window about 4 to 9 PM Sunday as the front's band of stronger cells crosses (RRFS and NBM peak 7 to 8 PM). Possible HRRR cell 5 to 6 AM Monday."
+      "text": "Light showers this afternoon and evening, heaviest about 3 to 7 PM Sunday but no model hour above 0.06 in. HRRR alone: 8 to 11 PM Monday, plus a 0.31 in hour 2 to 3 AM Tuesday."
     },
     {
       "type": "tide",
-      "text": "Sunday evening's rain falls on an outgoing tide, good for drainage. HRRR's Monday cell lands on the 5:42 AM high, modeled near 9.4 ft with about 2 ft of surge. Channel at Alameda 0.11 ft, base flow."
+      "text": "Monday night's HRRR rain falls on a falling tide (modeled 5.7 ft at 8 PM to 2.1 ft at 11 PM), good for drainage. Channel at Alameda 0.12 ft, base flow."
     },
     {
       "type": "action",
-      "text": "Clear street drain grates and yard drains by Sunday afternoon. Keep this page open 4 to 9 PM Sunday; no need to move cars. Check again early afternoon."
+      "text": "Clear street drain grates and yard drains by this afternoon. No need to move cars. Glance at this page 3 to 7 PM today and 8 to 11 PM Monday."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "No change from NWS since the last discussion: the 12:47 AM Sunday NWS San Francisco discussion (short term 11:28 PM Saturday) is still the latest. A weak upper trough and a surface low moving up the Northern California coast bring rain Sunday, spreading south through the day, with 0.5 to 1.0 in in the North Bay and 0.25 to 0.5 in elsewhere. NWS says the forecast may be underdoing rain, mainly for the North Bay, but expects no flooding beyond minor nuisance flooding. Thunderstorm chances are 10 to 15 percent away from the North Bay, late Sunday morning through the evening. The system tries to form a narrow cold-frontal rain band as it crosses the Bay Area, which may bring locally gustier winds and higher rainfall rates; NWS aviation timing puts the band of stronger cells near SFO about 4 to 9 PM Sunday. Peak gusts 30 to 40 mph. Light rain continues Monday and Monday night; Tuesday's system stays mostly south, under a tenth of an inch here, with strong winds still possible."
+      "text": "NWS San Francisco's 4:39 AM Sunday discussion added new aviation and marine sections; the short and long term (11:28 PM Saturday) are unchanged. A weak upper trough and a surface low moving up the Northern California coast bring rain Sunday, starting in the North Bay and spreading south through the day, with 0.5 to 1.0 in in the North Bay and 0.25 to 0.5 in elsewhere. NWS notes the forecast may be underdoing rain, mainly in the North Bay, but expects no flooding beyond minor nuisance flooding. Thunderstorm chances are 10 to 15 percent away from the North Bay, late Sunday morning through the evening, and the system tries to form a narrow cold-frontal rain band that may bring gustier winds and higher rainfall rates. The new aviation section has rain reaching SFO late Sunday morning, southerly gusts of 20 to 25 kt this afternoon and evening, a 15 percent chance of a thunderstorm Sunday afternoon, then scattered light showers overnight. Light rain continues Monday and Monday night into Tuesday; Tuesday's system stays mostly south, under a tenth of an inch here, with strong winds still possible."
     },
     {
       "title": "Model trends",
-      "text": "From 4 AM Sunday to 4 AM Wednesday, wettest 3 hours / storm total (changes since 1:20 AM Sunday):\n• HRRR (2 AM Sunday run): 0.41 / 0.72 in (down from 0.81 / 1.43 in). The 0.80 in hour from 6 to 7 PM Sunday is gone; that hour now shows about 0.02 in. Its wettest stretch is 3 to 6 AM Monday, essentially all in one 0.41 in hour from 5 to 6 AM, spread evenly at about 0.10 in per 15 minutes, the same pattern as the cells that have come and gone in earlier runs. This one has now appeared in two runs in a row. Otherwise HRRR has scattered light hours: 0.06 in from 2 to 3 PM Sunday and a few 0.07 in hours Monday afternoon and evening.\n• GFS: 0.41 / 0.69 in (from 0.81 / 1.40 in). Still matches HRRR hour for hour, so it is not an independent check.\n• RRFS (4 PM Saturday run, no newer run yet): 0.19 / 0.31 in, about 6 to 9 PM Sunday, 0.10 in from 7 to 8 PM (unchanged).\n• ECMWF: 0.18 / 0.43 in, about 1 to 4 PM Sunday (unchanged).\n• NBM: 0.11 / 0.26 in, about 5 to 8 PM Sunday, 0.05 in from 7 to 8 PM (down from 0.22 / 0.30 in). It has only about 0.01 in per hour Monday morning.\n\nThe 15-minute HRRR feed (ends 11:45 PM Monday) still carries a single 0.30 in 15-minute spike at 5:15 to 5:30 PM Sunday that the hourly 2 AM HRRR run does not show; the two feeds disagree, so treat it as a low-confidence shower cell. The independent models (RRFS, NBM, ECMWF) agree on a few tenths of an inch, heaviest Sunday afternoon and evening, with no hour above 0.10 in."
+      "text": "From 6 AM Sunday through early Wednesday, wettest 3 hours / storm total (changes since 4:20 AM Sunday):\n• HRRR (5 AM Sunday run, ends early Tuesday): 0.42 / 0.84 in (was 0.41 / 0.72 in). The big change is timing. The single 0.41 in hour early Monday morning is gone. Its wettest stretch is now 8 to 11 PM Monday: 0.17 in from 8 to 9 PM, 0.07 in from 9 to 10 PM and 0.18 in from 10 to 11 PM, followed by a lone 0.31 in hour from 2 to 3 AM Tuesday. Through Sunday it shows almost nothing, about 0.02 in from 3 to 4 PM.\n• GFS: 0.42 / 0.66 in (was 0.41 / 0.69 in). Again matches HRRR hour for hour through Monday night (0.16 in rather than 0.31 in for the Tuesday 2 to 3 AM hour), so it is not an independent check.\n• RRFS (new 10 PM Saturday run): 0.06 / 0.27 in (was 0.19 / 0.31 in from the 4 PM run). Sunday evening's 0.10 in hour is gone; it now has only scattered hours of 0.02 to 0.05 in, the largest 11 AM to noon Monday.\n• NBM: 0.13 / 0.29 in, about 4 to 7 PM Sunday, 0.06 in from 5 to 6 PM (was 0.11 / 0.26 in).\n• ECMWF: 0.11 / 0.35 in, about 4 to 7 PM Sunday at 0.03 to 0.04 in per hour (was 0.18 / 0.43 in).\n\nThe 15-minute HRRR feed (ends midnight Monday night) agrees with the hourly run on Monday night, about 0.46 in from 8 PM to midnight spread evenly. It disagrees on Sunday afternoon: it has about 0.37 in from 3 to 6 PM, including 0.19 in in the 15 minutes ending 5:30 PM, while the hourly HRRR run is nearly dry then. Treat that as a low-confidence shower cell. Overall the independent models (RRFS, NBM, ECMWF) agree on a quarter to a third of an inch spread over two days with no hour above 0.06 in; only HRRR and its GFS copy concentrate rain Monday night."
     },
     {
       "title": "Tide and the channel",
-      "text": "NOAA's Bay model (run ends 1 AM Tuesday) has surge of about 2.0 to 2.2 ft at Redwood City (up slightly from 1.8 to 2.0 ft): Sunday 7.2 ft at 4:49 AM modeled near 9.2 ft, Sunday 7.9 ft at 3:33 PM modeled near 10.0 ft, Monday 7.4 ft at 5:42 AM modeled near 9.4 ft, and Monday 7.2 ft at 4:46 PM modeled near 9.4 ft. By 7 PM Sunday the modeled water level is down to about 5.8 ft, falling toward the 10:43 PM low (-0.4 ft predicted, about 1.4 ft modeled), so the channel outlet should drain well during Sunday evening's frontal band. HRRR's Monday 5 to 6 AM cell lines up with the morning high plus surge, the setup that slows channel drainage, which is the main reason to keep an eye on it even at low confidence. NWS's Coastal Flood Advisory for Bayshore locations (up to 0.9 ft of inundation) runs until 5 PM Sunday; it covers shorelines and tidal waterways, not Athlone Terrace directly.\n\nChannel at Alameda de las Pulgas: 0.11 ft at 4 AM, flat between 0.11 and 0.15 ft for the past day (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at its last report, 5:13 PM Saturday (Monitoring 2.8 ft)."
+      "text": "NOAA's Bay model (run ends 1 AM Tuesday) keeps about 2.0 to 2.2 ft of surge at Redwood City highs: Sunday 7.9 ft at 3:33 PM modeled near 10.0 ft, Monday 7.4 ft at 5:42 AM modeled near 9.4 ft, Monday 7.2 ft at 4:46 PM modeled near 9.4 ft. Sunday's showers come just after the afternoon high, with the modeled level still 9.9 ft at 4 PM, 9.0 ft at 5 PM and 7.4 ft at 6 PM, so the channel outlet drains slowly early in the evening; with only light rain in most models that should not matter. HRRR's Monday 8 to 11 PM rain falls on the ebb toward the 11:39 PM low (0.2 ft predicted, about 1.8 ft modeled), with the modeled level dropping from 5.7 ft at 8 PM to 2.1 ft at 11 PM, which is good for drainage. Its 2 to 3 AM Tuesday hour comes on the rising tide ahead of the 6:34 AM high (7.6 ft predicted); the Bay model run does not reach that far, so there is no surge estimate yet. NWS's Coastal Flood Advisory for Bayshore locations (up to 0.9 ft of inundation) runs until 5 PM Sunday; it covers shorelines and tidal waterways, not Athlone Terrace directly.\n\nChannel at Alameda de las Pulgas: 0.12 ft at 7 AM, flat between 0.11 and 0.15 ft for the past day (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 AM (Monitoring 2.8 ft)."
     },
     {
       "title": "Current observations",
-      "text": "Dry so far. The Alameda channel gauge is steady at base flow. The county rain gauge upstream of Caltrain showed no rain at its last report, 5:13 PM Saturday, and that feed has not updated in about 11 hours, so its rain readings may lag or be missing once rain starts."
+      "text": "Dry so far on the street. NWS says rain is developing offshore and reaching the North Bay first. The Alameda channel gauge is steady at base flow, and the county rain gauge upstream of Caltrain showed no rain at 5:13 AM. That feed updated after about 12 hours, so its rain readings can lag well behind once rain starts; the Alameda channel level is the better live check."
     },
     {
       "title": "Uncertainty",
-      "text": "Timing confidence is fairly good: the front's band of stronger cells most likely crosses the mid-Peninsula about 4 to 9 PM Sunday. Intensity confidence is better than a few hours ago, because HRRR no longer shows a big Sunday evening hour and now sits closer to the other models through Sunday. The most likely outcome is a few tenths of an inch, which the street handles. The risk case is still a brief downpour from a cell or the frontal band; NWS notes it may bring higher rainfall rates, and HRRR has under-forecast big local bursts before. Monday's 5 to 6 AM HRRR cell has no support from NBM or ECMWF, and RRFS's latest run is 12 hours old. Neighbors who set the rating to HRRR only will see about 0.51 in, below Yellow; the consensus card shows none. Watch the next HRRR runs and the first newer RRFS run."
+      "text": "The main question is HRRR's Monday night band. It has jumped between runs for two days (Sunday evening, then Monday morning, now Monday night), and no independent model supports it, so treat the timing as low confidence. If it holds, 0.42 in over 3 hours on a falling tide is well within what the street handles; HRRR has under-forecast big local bursts before, which is why it is worth a look. For Sunday, all models now agree on light rain, but NWS still flags a slight chance of thunderstorms and a narrow frontal band with brief higher rates, and the 15-minute HRRR feed hints at a short cell around 5 PM. Neighbors who set the rating to HRRR only will see about 0.52 in, below Yellow; the consensus card shows none."
     },
     {
       "title": "What to do",
-      "text": "• By Sunday afternoon, clear leaves from street drain grates and yard drains.\n• No need to move cars out of the cul-de-sac; if the radar or a later update shows a strong band coming, moving them before 5 PM is cheap insurance.\n• Keep this page open from about 4 to 9 PM Sunday; the Caltrain rain gauge feed is lagging, so also watch the Alameda channel level.\n• Secure loose items ahead of 30 to 40 mph gusts; power outages can slow the pumps.\n• If a downpour hits, take timestamped photos of the street at the peak, and don't walk or drive through moving water.\n• Stay off the Bay shore and low shoreline paths around Sunday afternoon's high tide."
+      "text": "• By this afternoon, clear leaves from street drain grates and yard drains.\n• No need to move cars out of the cul-de-sac.\n• Keep an eye on this page about 3 to 7 PM Sunday in case a thunderstorm or the frontal band brings a short downpour, and again about 8 to 11 PM Monday if HRRR keeps its band.\n• Secure loose items ahead of gusty afternoon winds; power outages can slow the pumps.\n• If a downpour hits, take timestamped photos of the street at the peak, and don't walk or drive through moving water.\n• Stay off the Bay shore and low shoreline paths around this afternoon's high tide."
     }
   ],
   "sources": [
-    "Snapshot fetched 4:18 AM Sun Nov 29 (fresh run; written minutes later): HRRR (2 AM Sun run), RRFS (4 PM Sat run), NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends 11:45 PM Mon)",
-    "NWS San Francisco Area Forecast Discussion 12:47 AM Sun Nov 29 (short and long term 11:28 PM Sat, aviation 9:09 PM Sat)",
+    "Snapshot fetched 7:18 AM Sun Nov 29 (fresh run; written minutes later): HRRR (5 AM Sun run), RRFS (10 PM Sat run), NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Mon)",
+    "NWS San Francisco Area Forecast Discussion 4:39 AM Sun Nov 29 (short and long term 11:28 PM Sat, aviation and marine 4:36 AM Sun)",
     "NWS alerts: Coastal Flood Advisory (11:35 PM Sat, until 5 PM Sun)",
     "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 1 AM Tue)",
-    "County gauge feed read 4:02 AM (Atherton Channel at Alameda de las Pulgas 4:00 AM; upstream of Caltrain stage and rain gauge 5:13 PM Sat)",
+    "County gauge feed read 7:05 AM (Atherton Channel at Alameda de las Pulgas 7:00 AM; upstream of Caltrain stage and rain gauge 5:13 AM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
