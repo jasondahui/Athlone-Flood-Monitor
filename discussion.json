@@ -1,64 +1,68 @@
 {
-  "issued": "2026-11-29T19:25-08:00",
-  "next": "Only if a model brings back a heavy band (any model 0.25 in or more in 3 hours) or NWS issues a watch or warning; Friday's trough is the next system to watch",
-  "headline": "Sunday's cold front has passed with light rain and the Coastal Flood Advisory has expired; no model shows a storm for the street in the next 72 hours, so this is a quiet note.",
-  "outlook": "quiet",
+  "issued": "2026-11-30T10:20-08:00",
+  "next": "Late Monday evening if HRRR keeps or grows its midnight shower (sooner if any second model joins it); otherwise Tuesday morning, when Thursday's rain comes inside the 72-hour window",
+  "headline": "Only HRRR shows a brief heavier shower around midnight tonight (0.38 in in one hour); every other model and NWS expect just a few hundredths, so the street's rating stays at none.",
+  "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "The front brought light rain only: the county gauge upstream of Caltrain logged 0.04 in. Monday's showers have mostly faded; NBM, RRFS and ECMWF now show under 0.10 in in any 3 hours."
+      "dir": "shift",
+      "text": "HRRR moved its lone heavy hour from about 4 AM Tuesday to about 12 to 1 AM Tuesday and raised it from 0.24 to 0.38 in. NBM edged up to 0.09 in; RRFS and ECMWF went down."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours in the next 72 h: HRRR 0.24, GFS 0.24, ECMWF 0.07, RRFS 0.06, NBM 0.04 in. HRRR (copied by GFS) is the lone outlier with one hour about 4 AM Tuesday."
+      "text": "Wettest 3 hours in the next 72 h: HRRR 0.38, GFS 0.38 (copies HRRR), NBM 0.09, ECMWF 0.04, RRFS 0.01 in. HRRR is the outlier; NWS expects only a few hundredths."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Rating card consensus 0.06 in (middle of HRRR 0.24 x 1.25 = 0.30, RRFS 0.06, NBM 0.04): none. Yellow would take about 0.71 in in 3 hours or a measured 0.40 in hour."
+      "text": "Rating card consensus 0.09 in (middle of HRRR 0.38 x 1.25 = 0.48, NBM 0.09, RRFS 0.01): none. Yellow takes about 0.71 in in 3 hours or a measured 0.40 in hour."
+    },
+    {
+      "type": "timing",
+      "text": "If HRRR's shower cell verifies, about 12 to 1:30 AM Tuesday. Wednesday is dry. Light rain returns Thursday afternoon into Friday, just beyond this 72-hour window."
     },
     {
       "type": "tide",
-      "text": "Morning highs still run about 1.6 to 1.9 ft above predictions (modeled about 9.1 to 9.2 ft), but with little rain that does not matter. Channel at Alameda 0.25 ft, far below Monitoring."
+      "text": "Good timing: the midnight shower would fall near low tide (0.2 ft predicted at 11:39 PM). Channel at Alameda 0.19 ft at 10 AM, far below Monitoring (3.18 ft)."
     },
     {
       "type": "action",
-      "text": "Nothing needed for flooding. Secure loose items before Tuesday into Wednesday's north winds, and check back late in the week for Friday's trough."
+      "text": "No flood preparation needed. Clear leaves from street drain grates and yard drains this afternoon, ahead of tonight's possible shower and Thursday's rain."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "The cold front moved through this afternoon and evening. NWS San Francisco (3:40 PM Sunday) expects a break behind it, then isolated to scattered showers early Monday, with gusty, erratic winds near the strongest cells. Tuesday into Wednesday, northerly winds tighten, worst at the coast and in the hills; valleys stay more sheltered. NWS expects under 0.10 in here from Tuesday's upper low, which has trended farther south. Wednesday is dry. A trough around Friday may bring another round of beneficial rain, up to 0.50 in over that period, beyond this note's 72 hours. The Coastal Flood Advisory for Bayshore locations ended at 5 PM and no NWS alerts are in effect for the neighborhood."
+      "text": "Post-frontal showers are winding down this morning. NWS San Francisco (4:31 AM Monday; short and long term written 12:42 AM) expects up to a tenth of an inch more through today, with rain diminishing this afternoon and a less than 10% chance of thunderstorms. Tuesday's system keeps a southerly track: NWS expects only isolated showers in the Bay Area, likely just a few hundredths of an inch, with the heavier rain (0.5 to 1.00 in) in southern Monterey County. Gusty northerly winds Tuesday night into Wednesday are mainly for the Vaca Range and Altamont Pass; no Wind Advisory is expected. Wednesday should be the one fully dry day. Light rain is likely to return mid to late day Thursday into Friday, up to 0.25 in for interior areas, with more showers possible over the weekend. No NWS alerts are in effect for the neighborhood."
     },
     {
       "title": "Model trends",
-      "text": "From 7 PM Sunday through 72 hours, wettest 3 hours / total (changes since 1:19 PM Sunday):\n• HRRR (run ends 4 PM Tuesday): 0.24 / 0.28 in (was 0.16 in). Almost all of it is a single 0.24 in hour about 4 to 5 AM Tuesday; its noon Monday hour is gone.\n• GFS: 0.24 / 0.28 in, still identical to HRRR hour for hour, so not an independent check.\n• ECMWF: 0.07 / 0.16 in (was 0.09 in), mostly this evening.\n• RRFS: 0.06 / 0.07 in (was 0.09 in), this evening.\n• NBM: 0.04 / 0.14 in (was 0.14 in), light amounts spread out.\nThe 15-minute HRRR feed (ends midnight Monday night) has only 0.04 in in total, with no 15-minute period at 0.02 in or more. HRRR's heavy hour has jumped between runs for three days and no other model supports it; treat the 4 AM Tuesday hour as a possible shower cell, not a trend."
+      "text": "From 10 AM Monday through 72 hours, wettest 3 hours / total (changes since 7:25 PM Sunday):\n• HRRR (8 AM Monday run, ends 4 AM Wednesday): 0.38 / 0.43 in (was 0.24 in). Nearly all of it is one 0.38 in hour from about 12 to 1 AM Tuesday; the 4 AM Tuesday hour is gone. The 15-minute HRRR feed puts 0.13 in in the first 15 minutes after midnight and about 0.35 in in total from now through Tuesday night.\n• GFS: 0.38 / 0.43 in, again identical to HRRR hour for hour through Tuesday, so not an independent check.\n• NBM: 0.09 / 0.11 in (was 0.04 in), spread from about 10 PM tonight to 2 AM Tuesday. This is the only other model with any rain in the same window.\n• ECMWF: 0.04 / 0.08 in (was 0.07 in), very light early Tuesday.\n• RRFS (10 PM Sunday run): 0.01 / 0.01 in (was 0.06 in), essentially dry.\nHRRR's heavy hour has now jumped between runs for four days (noon Monday, then 4 AM Tuesday, now midnight) with no other model showing anything close. Treat it as a possible shower cell, not a trend.\n\nBeyond the window: ECMWF shows 0.28 in in 3 hours about 1 to 4 PM Thursday and GFS about 0.21 in, the first organized rain since Sunday's front. It falls just outside 72 hours now and will be covered in the next discussions."
     },
     {
       "title": "Tide and the channel",
-      "text": "Redwood City highs with NOAA's Bay model (run ends 1 PM Tuesday): Monday 7.4 ft at 5:42 AM, modeled about 9.1 ft; Monday 7.2 ft at 4:46 PM, modeled about 9.1 ft; Tuesday 7.6 ft at 6:34 AM, modeled about 9.2 ft. Surge stays near 1.6 to 1.9 ft, but the king tides are trending down. HRRR's 4 AM Tuesday hour would fall on the rising tide before the 6:34 AM high, the slowest time for the channel to drain, though a quarter inch is well within what the channel handles.\n\nChannel at Alameda de las Pulgas: 0.25 ft at 5:50 PM, up from 0.12 to 0.14 ft earlier with the front's rain (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 PM (Monitoring 2.8 ft)."
+      "text": "Redwood City tides with NOAA's Bay model (run ends 7 AM Wednesday): low 0.2 ft at 11:39 PM tonight, modeled about 1.5 ft at midnight; Tuesday high 7.6 ft at 6:34 AM, modeled about 9.4 ft; Tuesday high 6.6 ft at 6:06 PM, modeled about 8.7 ft; Wednesday high 8.0 ft at 7:21 AM, modeled at least 9.7 ft when the run ends. The model still runs about 1.2 to 2.1 ft above predictions. Correction to the last discussion: morning highs are building again, to 8.3 ft Thursday at 8:05 AM, so Thursday's rain would follow a high morning tide. Tonight's possible shower would come right at low tide, the best time for the channel to drain.\n\nChannel at Alameda de las Pulgas: 0.19 ft at 10 AM, back down from a 0.39 ft peak at 7 PM Sunday (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 AM, the latest reading (Monitoring 2.8 ft)."
     },
     {
       "title": "Current observations",
-      "text": "The county rain gauge upstream of Caltrain recorded 0.04 in from 4 to 5 PM and nothing since, 0.04 in for the day. The small rise on the Alameda channel gauge matches that light rain."
+      "text": "The county rain gauge upstream of Caltrain has 0.20 in over the past 24 hours: 0.04 in at 4 PM, 0.08 in at 6 PM and 0.04 in at 8 PM Sunday, then 0.04 in at 3 AM Monday. Its latest report is 5:13 AM with no rain in the last 6 hours. The channel rose only slightly with Sunday evening's rain and has settled back."
     },
     {
       "title": "Uncertainty",
-      "text": "Low for the next 72 hours. Even if HRRR's isolated hour verifies, 0.24 in stays below the 0.40 in one-hour mark for Yellow. Friday's trough carries more uncertainty, and NWS mentions a chance of thunderstorms with it; a new discussion will follow if any model shows 0.25 in or more in 3 hours."
+      "text": "Low for flooding. Even if HRRR's hour verifies exactly, 0.38 in is just under the 0.40 in one-hour mark for Yellow, and HRRR has under-forecast big local bursts before, so a stronger cell cannot be ruled out. But no other model supports it, NWS expects only a few hundredths here, and the timing at low tide helps drainage. Thursday's rain is more certain but looks light to moderate; the high Thursday morning tide is the factor to watch there."
     },
     {
       "title": "What to do",
-      "text": "• No flood preparation needed; cars can stay put.\n• Keep street drain grates and yard drains clear of leaves ahead of Friday's possible rain.\n• Secure loose items before Tuesday into Wednesday's north winds; power outages can slow the pumps."
+      "text": "• No flood preparation needed; cars can stay put.\n• Clear leaves from street drain grates and yard drains this afternoon, ahead of tonight's possible shower and Thursday's rain.\n• If a heavy downpour does hit around midnight, a timestamped photo of the street helps calibrate the dashboard. Don't walk or drive through moving water."
     }
   ],
   "sources": [
-    "Snapshot fetched 6:03 PM Sun Nov 29 (about 80 minutes before writing): HRRR (run ends 4 PM Tue), RRFS, NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Mon)",
-    "NWS San Francisco Area Forecast Discussion 3:40 PM Sun Nov 29 (short and long term 10:42 AM, aviation and marine 3:39 PM)",
-    "NWS alerts: none in effect",
-    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 1 PM Tue)",
-    "County gauge feed read 5:55 PM (Atherton Channel at Alameda de las Pulgas 5:50 PM; upstream of Caltrain stage and rain gauge 5:13 PM)",
+    "Snapshot fetched 10:19 AM Mon Nov 30 (fresh run requested; about 1 minute before writing): HRRR 8 AM run (ends 4 AM Wed), RRFS 10 PM Sun run, NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Tue night)",
+    "NWS San Francisco Area Forecast Discussion 4:31 AM Mon Nov 30 (short and long term 12:42 AM, aviation and marine 4:30 AM)",
+    "NWS alerts: none in effect for the neighborhood",
+    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 7 AM Wed)",
+    "County gauge feed read 10:10 AM (Atherton Channel at Alameda de las Pulgas 10:00 AM; upstream of Caltrain stage and rain gauge 5:13 AM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
