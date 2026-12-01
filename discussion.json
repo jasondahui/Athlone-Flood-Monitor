@@ -1,68 +1,68 @@
 {
-  "issued": "2026-11-30T13:20-08:00",
-  "next": "Early Tuesday morning, or sooner if a model brings back a heavier burst tonight or Thursday's rain grows",
-  "headline": "HRRR has dropped its midnight downpour, so tonight now looks like a few hundredths at most; Thursday midday's rain is the next thing to watch, and the street's rating stays at none.",
+  "issued": "2026-11-30T19:25-08:00",
+  "next": "Tuesday morning, or sooner if Thursday's rain keeps growing or HRRR's shower tonight turns heavier",
+  "headline": "Thursday's rain has grown in GFS and RRFS while ECMWF eased and shifted onto Thursday morning's high tide; every model still stays well below Yellow, and the street's rating stays at none.",
   "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "HRRR's heavy hour around midnight is gone: its wettest 3 hours fell from 0.38 to 0.06 in, and its 15-minute feed from about 0.35 to 0.04 in through Tuesday night."
+      "dir": "up",
+      "text": "Thursday grew: GFS's wettest 3 hours rose from 0.10 to 0.43 in and RRFS now shows 0.27 in. ECMWF eased from 0.30 to 0.21 in but moved earlier, onto Thursday's morning high tide."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours in the next 72 h: ECMWF 0.30 (Thursday midday), GFS 0.10, NBM 0.08, HRRR 0.06, RRFS 0.06 in. Models now agree tonight is light; ECMWF is the wet outlier for Thursday."
+      "text": "Wettest 3 hours in the next 72 h: GFS 0.43, RRFS 0.27, ECMWF 0.21 (all Thursday), HRRR 0.17 (tonight), NBM 0.08 in. GFS is the wet outlier; NBM stays lightest."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Rating card consensus 0.07 in (middle of HRRR 0.06 x 1.25 = 0.07, NBM 0.08, RRFS 0.06): none. Yellow takes about 0.71 in in 3 hours or a measured 0.40 in hour."
+      "text": "Rating card consensus 0.21 in (middle of HRRR 0.17 x 1.25 = 0.21, RRFS 0.27, NBM 0.08): none. Yellow takes about 0.71 in in 3 hours or a measured 0.40 in hour."
     },
     {
       "type": "timing",
-      "text": "Light showers about 8 PM tonight to 4 AM Tuesday. Wednesday dry. Thursday's rain most likely late morning into afternoon: about 11 AM to 2 PM in ECMWF, later in RRFS."
+      "text": "A brief shower possible about 9 PM to midnight tonight (HRRR only, low confidence). Wednesday dry. Thursday's rain spreads from about 8 AM (ECMWF) to 7 PM (RRFS); GFS peaks about noon to 3 PM."
     },
     {
       "type": "tide",
-      "text": "Tonight's showers fall near low tide (0.2 ft at 11:39 PM). Thursday's rain follows an 8.3 ft high at 8:05 AM on a falling tide. Channel at Alameda 0.20 ft, far below Monitoring (3.18 ft)."
+      "text": "Thursday's 8.3 ft high at 8:05 AM is the week's highest; ECMWF's peak overlaps it, GFS's comes on the falling tide. Channel at Alameda 0.16 ft, far below Monitoring (3.18 ft)."
     },
     {
       "type": "action",
-      "text": "No flood preparation needed. Clear leaves from street drain grates and yard drains by Wednesday, ahead of Thursday's rain; tonight's gusty north winds will bring more leaves down."
+      "text": "No flood preparation needed. Clear leaves from street drain grates and yard drains by Wednesday evening, after the north winds and before Thursday's rain."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "Isolated showers continue this afternoon from leftover moisture and a passing upper-level trough to the north. NWS San Francisco (12:31 PM Monday) expects shower activity to diminish tonight from north to south as the focus shifts to the Central Coast, with the bulk of Tuesday's moisture staying to our south. Strong northerly winds develop tonight and last through Wednesday morning, with widespread gusts of 20 to 30 mph. Wednesday should be dry. On Thursday an upper-level low digs down the Pacific Northwest coast toward the Great Basin; NWS expects rain on its approach and from wrap-around moisture, but limited totals because it spends little time over the water, with a slight chance of thunderstorms mainly over the ocean. NWS calls all of this week's rain beneficial. One of NWS's key messages is minor coastal flooding Wednesday through next Monday; its discussion gives no detail for the Bay shoreline. No NWS alerts are in effect for the neighborhood."
+      "text": "Isolated showers linger this evening as leftover moisture moves through; NWS San Francisco (12:30 PM Monday, aviation and marine updated 3:34 PM) expects activity to diminish tonight from north to south as the focus shifts to the Central Coast, with Tuesday's moisture mostly staying to our south. Strong northerly winds develop tonight and last through Wednesday morning, with widespread gusts of 20 to 30 mph. Wednesday should be dry under a weak ridge. On Thursday an upper-level low digs down the Pacific Northwest coast and heads southeast into the Great Basin; NWS expects rain on its approach and from wrap-around moisture, but limited totals because the low spends little time over the water. NWS keeps a slight chance of thunderstorms, best over the ocean, and says it depends on where the low tracks. NWS continues to call this week's rain beneficial, and lists minor coastal flooding Wednesday through next Monday as a key message, with no detail for the Bay shoreline. No NWS alerts are in effect for the neighborhood."
     },
     {
       "title": "Model trends",
-      "text": "From 1 PM Monday through 72 hours (to about 1 PM Thursday), wettest 3 hours / total, with changes since the 10:20 AM discussion:\n• HRRR (11 AM Monday run, ends 10 AM Wednesday): 0.06 / 0.06 in (was 0.38 in). The single heavy hour near midnight is gone; only 0.06 in falls around 1 AM Tuesday. The 15-minute HRRR feed now has about 0.04 in in total from 11:30 PM tonight to 1:15 AM Tuesday, down from about 0.35 in.\n• RRFS (4 AM Monday run): 0.06 / 0.06 in (was 0.01 in), all from 11 PM tonight to 1 AM Tuesday.\n• NBM: 0.08 / 0.18 in (was 0.09 in). About 0.07 in tonight, then its wettest 3 hours about 11 AM to 2 PM Thursday.\n• ECMWF: 0.30 / 0.66 in (was 0.04 in for the old window). About 0.23 in spread over 8 PM tonight to 5 AM Tuesday, then the wettest 3 hours about 11 AM to 2 PM Thursday, with about 0.41 in Thursday from 8 AM to 2 PM.\n• GFS: 0.10 / 0.15 in. It no longer copies HRRR's burst: 0.06 in about 1 AM Tuesday and 0.10 in about 11 AM to 2 PM Thursday.\nAll five models now agree tonight's showers are light; the HRRR hour the last discussion flagged as a lone shower cell did not hold up in the next runs. Thursday's rain has moved inside the 72-hour window. ECMWF is the wettest model by about three times; NBM and GFS keep it light.\n\nJust beyond the window (Thursday afternoon and evening): RRFS, at the very end of its run, has a single 0.24 in hour about 4 PM; GFS has about 0.10 in at 2 PM; ECMWF and NBM keep light rain going into Thursday night. The next discussions will cover this as it comes into range."
+      "text": "From 7 PM Monday through 72 hours (to about 7 PM Thursday), wettest 3 hours / total, with changes since the 1:20 PM discussion:\n• HRRR (5 PM Monday run, ends 4 PM Wednesday): 0.17 / 0.20 in (was 0.06 in), about 9 PM to midnight tonight, with 0.10 in in the 10 PM hour. The 15-minute HRRR feed has about 0.18 in tonight, mostly between 9:30 and 10 PM. No other independent model has this burst (GFS shows the same 0.10 and 0.07 in hours, as it blends in HRRR at short range), so treat it as a low-confidence shower cell, not a trend. HRRR does not reach Thursday yet.\n• RRFS (10 AM Monday run): 0.27 / 0.57 in (was 0.06 in). Light rain from about 1 PM Thursday, with its wettest 3 hours about 4 to 7 PM and a 0.18 in hour about 6 PM, near the end of its run.\n• GFS: 0.43 / 0.92 in (was 0.10 in). Thursday's rain from about 10 AM, wettest 3 hours about noon to 3 PM, with a 0.20 in hour about 1 PM.\n• ECMWF: 0.21 / 0.59 in (was 0.30 in). It dropped most of tonight's rain (now about 0.03 in per hour from 2 to 5 AM Tuesday) and starts Thursday's rain earlier: wettest 3 hours about 8 to 11 AM, then lighter rain until about 2 PM.\n• NBM: 0.08 / 0.35 in (was 0.08 in). A steady 0.02 to 0.03 in per hour through Thursday daytime.\nThe models now agree Thursday is the main event, but disagree on timing by most of the day (ECMWF morning, GFS midday, RRFS late afternoon) and on intensity by about five times (NBM 0.08 to GFS 0.43 in). All stay well under Yellow's 0.71 in, and no model has an hour near 0.40 in."
     },
     {
       "title": "Tide and the channel",
-      "text": "Redwood City tides with NOAA's Bay model (run ends 7 AM Wednesday): high 7.2 ft at 4:46 PM today, modeled about 9.3 ft; low 0.2 ft at 11:39 PM, modeled about 1.6 ft; Tuesday high 7.6 ft at 6:34 AM, modeled about 9.4 ft; Tuesday high 6.6 ft at 6:06 PM, modeled about 8.7 ft; Wednesday high 8.0 ft at 7:21 AM, modeled about 9.7 ft at 7 AM when the run ends. The model continues to run about 1.4 to 2.1 ft above predictions. Thursday's high is 8.3 ft at 8:05 AM, falling to a 0.9 ft low at 2:41 PM; the model does not reach Thursday yet. If ECMWF's timing is right, Thursday's heaviest rain would fall on that falling tide, which helps the channel drain. Tonight's showers come near low tide.\n\nChannel at Alameda de las Pulgas: 0.20 ft at 1 PM, steady between 0.16 and 0.21 ft all day (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: the stage reading has not updated since 0.07 ft at 5:13 AM (Monitoring 2.8 ft)."
+      "text": "Redwood City tides with NOAA's Bay model (run ends 1 PM Wednesday): low 0.2 ft at 11:39 PM tonight, modeled about 1.4 ft; Tuesday high 7.6 ft at 6:34 AM, modeled about 9.2 ft; Tuesday low 2.4 ft at 12:28 PM, modeled about 3.7 ft; Tuesday high 6.6 ft at 6:06 PM, modeled about 8.5 ft; Wednesday high 8.0 ft at 7:21 AM, modeled about 9.6 ft. The model keeps water about 1.2 to 1.9 ft above predictions. Thursday: high 8.3 ft at 8:05 AM, the highest of the week, falling to a 0.9 ft low at 2:41 PM, then a 6.3 ft high at 8:37 PM; the Bay model does not reach Thursday yet. ECMWF's wettest hours would come right at and after the morning high, when the channel drains most slowly; GFS's peak comes on the falling tide, which helps; RRFS's comes on the rising evening tide. Any shower tonight falls on the falling tide toward the low.\n\nChannel at Alameda de las Pulgas: 0.16 ft at 6 PM, between 0.14 and 0.21 ft all day (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 PM (Monitoring 2.8 ft)."
     },
     {
       "title": "Current observations",
-      "text": "The county rain gauge upstream of Caltrain has 0.24 in over the past 24 hours, including 0.04 in at 11 AM today; nothing has fallen there since. The channel did not respond to this morning's showers."
+      "text": "The county rain gauge upstream of Caltrain has 0.12 in over the past 24 hours; its last measurable rain was 0.04 in at 11 AM, and nothing has fallen in the past 6 hours. The channel shows no response to today's showers."
     },
     {
       "title": "Uncertainty",
-      "text": "Low for flooding. Tonight is now a light-shower night in every model, at low tide. Thursday is the larger question: ECMWF's 0.30 in in 3 hours is still well under half of what Yellow needs, but the timing is not settled: GFS and ECMWF peak around midday, while RRFS's lone heavier hour comes about 4 PM, just past this window. HRRR does not reach Thursday yet, and it has under-forecast big local bursts before. NWS mentions a slight chance of thunderstorms Thursday, mostly offshore; a thunderstorm over the street is the main way a short burst could run higher than any model shows. The Thursday morning high tide is the highest of the week, so heavier rain arriving earlier than modeled would drain more slowly."
+      "text": "Low for flooding. The rating card's 0.21 in mixes HRRR's possible shower tonight with RRFS's Thursday afternoon numbers, because HRRR does not reach Thursday yet; once it does, the consensus could move either way. Even GFS, the wettest model, has about 60 percent of what Yellow needs. The main ways this could run higher: a thunderstorm over the street Thursday (NWS gives a slight chance, mostly offshore), HRRR's known tendency to under-forecast local bursts, or ECMWF's morning timing holding while the rain grows, since that would coincide with the week's highest tide and the Bay running above predictions. Timing remains spread over most of Thursday."
     },
     {
       "title": "What to do",
-      "text": "• No flood preparation needed; cars can stay put.\n• Clear leaves from street drain grates and yard drains by Wednesday. Tonight's gusty north winds will bring more leaves down.\n• Gusty winds can cause power outages, which can slow the pumps; nothing indicates a problem for this week's light rain.\n• If a heavy downpour does hit, a timestamped photo of the street helps calibrate the dashboard. Don't walk or drive through moving water."
+      "text": "• No flood preparation needed; cars can stay put.\n• Clear leaves from street drain grates and yard drains on Wednesday afternoon or evening, after the north winds ease and before Thursday's rain.\n• Gusty winds Tuesday into Wednesday can cause power outages, which can slow the pumps; nothing suggests a problem for this week's rain.\n• If a heavy downpour does hit Thursday, a timestamped photo of the street helps calibrate the dashboard. Don't walk or drive through moving water."
     }
   ],
   "sources": [
-    "Snapshot fetched 1:17 PM Mon Nov 30 (fresh run requested; about 2 minutes before writing): HRRR 11 AM run (ends 10 AM Wed), RRFS 4 AM run, NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Tue night)",
-    "NWS San Francisco Area Forecast Discussion 12:31 PM Mon Nov 30 (aviation and marine 10:02 AM, beaches 10:26 AM)",
+    "Snapshot fetched 6:47 PM Mon Nov 30 (about 40 minutes before writing): HRRR 5 PM run (ends 4 PM Wed), RRFS 10 AM run, NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Tue night)",
+    "NWS San Francisco Area Forecast Discussion 3:34 PM Mon Nov 30 (short and long term 12:30 PM, beaches 10:26 AM)",
     "NWS alerts: none in effect for the neighborhood",
-    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 7 AM Wed)",
-    "County gauge feed read 1:10 PM (Atherton Channel at Alameda de las Pulgas 1:00 PM; upstream of Caltrain rain gauge 11:50 AM, stage 5:13 AM)",
+    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 1 PM Wed)",
+    "County gauge feed read 6:40 PM (Atherton Channel at Alameda de las Pulgas 6:00 PM; upstream of Caltrain rain gauge and stage 5:13 PM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
