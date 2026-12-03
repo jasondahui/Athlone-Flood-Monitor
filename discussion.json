@@ -1,68 +1,68 @@
 {
-  "issued": "2026-12-02T13:20-08:00",
-  "next": "Early Thursday morning, or sooner if HRRR or a second model picks up a heavy burst",
-  "headline": "Thursday's rain has trended much lighter: HRRR now shows almost nothing (0.03 in) and NWS cut inland totals to about a tenth of an inch, so the rating card drops to 0.18 in (none); the main thing to watch is a stray downpour or thunderstorm on the surge-boosted morning high tides.",
+  "issued": "2026-12-02T22:25-08:00",
+  "next": "Thursday morning, or sooner if the afternoon shower burst strengthens or a third model picks it up",
+  "headline": "Thursday's rain is still light overall, but the newest HRRR and GFS now add a short shower burst early Thursday afternoon (wettest 3 hours about 0.25 to 0.34 in), so the rating card edges up to about 0.24 in: still none, with the afternoon burst the thing to watch.",
   "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "HRRR (11 AM run): wettest 3 hours fell from 0.20 to 0.03 in, storm total from 0.26 to 0.03 in. GFS also fell to 0.04 in. NWS says Thursday now looks quite a bit lighter."
+      "dir": "up",
+      "text": "HRRR (8 PM run, 15-minute): wettest 3 hours up from 0.03 to 0.25 in, from a burst about 12:15 to 3:15 PM Thursday. GFS also up, 0.04 to 0.34 in, same window."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours: RRFS 0.25, NBM 0.18, ECMWF 0.10, GFS 0.04, HRRR 0.03 in. RRFS is the wet outlier, driven by one 0.16 in shower hour early Friday that no other model shows."
+      "text": "Wettest 3 hours: GFS 0.34, HRRR 0.25, RRFS 0.24, NBM 0.16, ECMWF 0.09 in. RRFS and NBM peak in the morning band; HRRR and GFS in the afternoon showers. RRFS's lone Friday cell is gone."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Rating card consensus 0.18 in (middle of HRRR 0.03 x 1.25 = 0.04, RRFS 0.25, NBM 0.18): none. Reaching sidewalk would take a thunderstorm-type downpour no model shows."
+      "text": "Consensus about 0.24 in (middle of HRRR 0.25 x 1.25 = 0.31, RRFS 0.24, NBM 0.16): none. HRRR alone sits near the sidewalk level; reaching yard would take a thunderstorm-type downpour."
     },
     {
       "type": "timing",
-      "text": "Dry tonight. Light rain Thursday from about 5 or 6 AM, steadiest 8 AM to noon, light showers into the afternoon. Possible showers again early Friday (RRFS only), then dry Saturday."
+      "text": "Rain starts about 5 to 7 AM Thursday, steadiest 8 to 11 AM. Then a showery break, with the heaviest showers most likely about 1 to 3 PM. Mostly over by evening; dry Friday afternoon and Saturday."
     },
     {
       "type": "tide",
-      "text": "Thursday's 8.3 ft high at 8:05 AM runs about 9.9 ft on the Bay model (about 1.6 ft surge), right as rain starts. Channel at Alameda 0.13 ft, far below Monitoring (3.18 ft)."
+      "text": "Thursday 8:05 AM high (8.3 ft) runs about 9.6 ft on the Bay model, overlapping the morning rain. The afternoon burst lands near the 2:41 PM low, which helps drainage. Channel 0.13 ft, dry-weather."
     },
     {
       "type": "action",
-      "text": "Clear leaves from street drain grates and yard drains this evening. No need to move cars on current forecasts. Watch for a sudden downpour Thursday or Friday morning near high tide."
+      "text": "Clear street drain grates and yard drains tonight. No need to move cars on current forecasts. Keep the page open Thursday about 12 to 4 PM in case a downpour or thunderstorm develops."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "NWS San Francisco's 8:57 AM update says rain has trended down for both Thursday and Sunday: Thursday now looks quite a bit lighter, with storm totals under half an inch on the coast and closer to a tenth of an inch inland, and Sunday's rain has basically been erased. The cold front reaches the North Bay early Thursday and moves southeast through the day; NWS aviation forecasters have showers and lower clouds around the Bay from about 3 AM to 1 PM Thursday. The remaining question, per NWS, is convection Thursday through Friday: steep lapse rates with the front and a much colder airmass behind it over a warm ocean could set off isolated thunderstorms, mostly over the water, including a \"sneakier\" low chance on Friday. Dry Saturday, then much colder into next week.\n\nNWS reissued the Coastal Flood Advisory at 11:13 AM and extended it to 2 PM Tuesday, Dec 8, for the San Francisco Bay shoreline: up to 1.5 ft of inundation in low-lying areas near shorelines and tidal waterways, with up to 1.2 ft of surge on the morning high tides. That is Bay flooding, not rain, but it means the channel drains into a higher-than-normal Bay every morning this week."
+      "text": "The cold front is approaching from the Pacific Northwest tonight. NWS San Francisco's 8:01 PM update made no forecast changes but says pre-frontal rain reaches the North Bay by sunrise and spreads southeast through the day, likely affecting the morning commute. Their afternoon discussion describes two phases: a steady rain band moving north to south through Thursday morning, then a switch to showery convection from Thursday afternoon into Friday as cold air moves in aloft. NWS puts the thunderstorm chance at about 15%, peaking Thursday afternoon (RRFS shows the most instability then), and the Storm Prediction Center has the Bay Area in \"general thunder\": thunderstorms possible, none severe expected. NWS still expects light totals, about 1/10 to 1/4 inch inland, and says that has been trending down. Dry Friday night onward, with cold mornings; Sunday's rain chance is now under 30% and very light.\n\nThe Coastal Flood Advisory for the San Francisco Bay shoreline was reissued at 8:51 PM, still until 2 PM Tuesday, Dec 8: up to 1.5 ft of inundation in low-lying areas near shorelines and tidal waterways, from high tides with up to 1.2 ft of surge."
     },
     {
       "title": "Model trends",
-      "text": "From 1 PM Wednesday through 72 hours, wettest 3 hours / total, with changes since the 1:25 AM discussion:\n• HRRR (11 AM Wednesday run, was 11 PM Tuesday; ends 10 AM Friday): 0.03 / 0.03 in (was 0.20 / 0.26 in). The big change. The 8 AM Thursday shower cell is gone; only 0.016 in near 6 and 7 AM remains. Its 15-minute forecast shows a light drizzle, 0.004 in per 15 minutes, from about 5:15 to 7 AM Thursday.\n• GFS: 0.04 / 0.10 in (was 0.20 / 0.45 in). Still tracking HRRR on Thursday morning, plus a few hundredths near 10 and 11 AM Friday.\n• RRFS (4 AM Wednesday run, was 4 PM Tuesday): 0.25 / 0.74 in (was 0.24 / 0.53 in). Thursday's peak is 0.13 in near 9 AM, with light rain through the afternoon and showers Thursday night. Its wettest 3 hours moved to Friday 5 to 7 AM, built on one 0.16 in hour near 5 AM.\n• NBM: 0.18 / 0.36 in (was 0.18 / 0.51 in). Rain from about 6 AM Thursday, peak 0.07 in near 9 AM, light after noon.\n• ECMWF: 0.10 / 0.29 in (was 0.15 / 0.32 in). A steady 0.03 in per hour from 5 AM to 1 PM Thursday.\nThe models still agree on light rain Thursday morning, peaking around 9 AM, but amounts have dropped, matching NWS's lighter forecast. RRFS's 0.16 in hour early Friday is a single isolated cell no other model supports, so it is a low-confidence shower, not a trend; RRFS has also run heavy on convection before. It does fit NWS's mention of post-frontal showers and a low thunder chance Friday."
+      "text": "From 10 PM Wednesday through 72 hours, wettest 3 hours / total, with changes since the 1:20 PM discussion:\n• HRRR (8 PM Wednesday run, 15-minute forecast through midnight Thursday; the hourly HRRR feed returned no data this hour): 0.25 / 0.50 in (was 0.03 / 0.03 in). The big change. Light rain 6:15 to 10 AM, then showers building after noon, with the hardest 15 minutes 0.06 in near 2 PM and about 0.13 in in the 2 PM hour.\n• GFS: 0.34 / 0.54 in (was 0.04 / 0.10 in). Morning rain plus a 0.24 in hour near 2 PM, the same afternoon window as HRRR.\n• RRFS (10 AM Wednesday run, was 4 AM): 0.24 / 0.32 in (was 0.25 / 0.74 in). Peak 0.13 in near 9 AM and 0.09 in near 11 AM, then only traces in the afternoon. Its isolated 0.16 in Friday-morning cell is gone.\n• NBM: 0.16 / 0.28 in (was 0.18 / 0.36 in). Rain 7 AM to 1 PM Thursday, peak 0.06 in per hour at 9 and 10 AM.\n• ECMWF: 0.09 / 0.23 in (was 0.10 / 0.29 in). A steady 0.02 to 0.03 in per hour from 5 AM to 1 PM.\nAll five agree on light steady rain Thursday morning. The split is the afternoon: HRRR and GFS now put the hardest rain in post-frontal showers around 1 to 3 PM, which matches NWS's timing for the convective phase, while RRFS, NBM and ECMWF are nearly dry then. Two independent models agreeing makes this more than a single isolated cell, but showers like these are hit-or-miss at street scale."
     },
     {
       "title": "Tide and the channel",
-      "text": "Redwood City tides with NOAA's Bay model (now runs to 7 AM Friday). Tonight's 6.3 ft high at 7:25 PM is modeled near 8.1 ft (about 1.8 ft above the prediction).\n\nThursday: high 8.3 ft at 8:05 AM, modeled 9.9 ft at 8 AM (about 1.6 ft of surge), right at the start of the rain and the wettest hours in RRFS and NBM. The model falls to 8.2 ft by 10 AM, 6.6 ft by 11 AM and 5.1 ft by noon. Low 0.9 ft at 2:41 PM; high 6.3 ft at 8:37 PM, modeled near 8.2 ft at 9 PM.\n\nFriday: high 8.5 ft at 8:45 AM. The Bay model already reaches 8.8 ft at 7 AM, its last hour, and still rising, so Friday's morning high will also run well above prediction. RRFS's isolated 5 AM shower would fall on that rising tide.\n\nChannel at Alameda de las Pulgas: 0.13 ft at 1 PM, steady dry-weather level (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 AM, the latest reading in the feed (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft)."
+      "text": "Redwood City tides with NOAA's Bay model (now runs to 7 PM Friday).\n\nThursday: high 8.3 ft at 8:05 AM, modeled about 9.6 ft at 8 AM (about 1.3 ft of surge, slightly less than the 1.6 ft shown this afternoon). That overlaps the steadiest morning rain in RRFS and NBM; the model falls to 7.8 ft by 10 AM and 4.8 ft by noon. Low 0.9 ft at 2:41 PM, modeled near 2.4 ft, so the afternoon shower window falls near low water, which favors channel drainage. Evening high 6.3 ft at 8:37 PM, modeled near 8.0 ft.\n\nFriday: high 8.5 ft at 8:45 AM, modeled about 9.8 ft near 9 AM (about 1.3 ft of surge). No model now shows meaningful rain on Friday's high tide.\n\nChannel at Alameda de las Pulgas: 0.13 ft at 10 PM, steady dry-weather level (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:13 PM, the latest reading in the feed (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft)."
     },
     {
       "title": "Current observations",
-      "text": "Dry. The county rain gauge upstream of Caltrain shows no rain in the past 24 hours (latest reading 5:13 AM). The channel is steady at dry-weather levels. NWS notes high clouds arriving from the northwest ahead of the front this afternoon."
+      "text": "Dry. The county rain gauge upstream of Caltrain shows no rain in the past 24 hours (latest check-in 5:13 PM). The channel is steady at dry-weather levels. NWS notes high clouds moving in ahead of the front this evening."
     },
     {
       "title": "Uncertainty",
-      "text": "Low for steady rain: every model and NWS now point to a light event, and no model's wettest 3 hours reaches the 0.71 in garage level or even comes close. The open risk is convective. NWS is focused on isolated thunderstorms with the front Thursday and in the colder air behind it Friday, and HRRR has under-forecast local bursts by about 3 times before. A single downpour near the 8 AM high tides on Thursday or Friday is the one way this turns into street water; RRFS's lone Friday cell is a hint of that, but no other model backs it."
+      "text": "Low for the morning rain band: every model and NWS agree it is light. Moderate for the afternoon: HRRR and GFS show a short shower burst, RRFS, NBM and ECMWF do not, and NWS calls the thunderstorm question one that \"could still go either way.\" HRRR has under-forecast local bursts by about 3 times before, so if a thunderstorm does form over or near the street, a short downpour well above any model number is possible. No model's wettest 3 hours comes near the 0.71 in garage level. One more caveat: the hourly HRRR feed was missing from this snapshot, so the HRRR numbers here come from its 15-minute forecast, and the dashboard's rating card may show a slightly different consensus."
     },
     {
       "title": "What to do",
-      "text": "• Clear leaves from street drain grates and yard drains this evening, before Thursday's rain.\n• Moving cars out of the cul-de-sac is not needed on current forecasts.\n• Glance at the page Thursday from about 7 AM to noon and early Friday morning, around the high tides.\n• If a sudden downpour or thunderstorm hits, a timestamped photo of the street helps calibrate the dashboard. Don't walk or drive through moving water."
+      "text": "• Clear leaves from street drain grates and yard drains tonight, before the morning rain.\n• Moving cars out of the cul-de-sac is not needed on current forecasts.\n• Glance at the page around the 8 AM high tide, and keep it open Thursday from about noon to 4 PM for the shower window.\n• If a downpour or thunderstorm hits, a timestamped photo of the street helps calibrate the dashboard. Don't walk or drive through moving water."
     }
   ],
   "sources": [
-    "Snapshot fetched 1:18 PM Wed Dec 2 (fresh run minutes before writing; the scheduled 9:40 AM snapshot was over 3.5 hours old): HRRR 11 AM Wed run, RRFS 4 AM Wed run, NBM, ECMWF and GFS via Open-Meteo, HRRR 15-minute (ends midnight Thu night)",
-    "NWS San Francisco Area Forecast Discussion 9:57 AM Wed Dec 2 (update 8:57 AM; long term 12:01 AM)",
-    "NWS alerts: Coastal Flood Advisory until 2 PM Tue Dec 8 (issued 11:13 AM Wed)",
-    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 7 AM Fri)",
-    "County gauge feed generated 1:05 PM (Atherton Channel at Alameda de las Pulgas 1:00 PM; upstream of Caltrain rain gauge and stage 5:13 AM)",
+    "Snapshot fetched 10:19 PM Wed Dec 2 (fresh run minutes before writing; the scheduled 7:18 PM snapshot was 3 hours old): HRRR 8 PM Wed run (15-minute forecast; hourly HRRR returned no data), RRFS 10 AM Wed run, NBM, ECMWF and GFS via Open-Meteo",
+    "NWS San Francisco Area Forecast Discussion 9:58 PM Wed Dec 2 (update 8:01 PM; short and long term 1:22 PM)",
+    "NWS alerts: Coastal Flood Advisory until 2 PM Tue Dec 8 (reissued 8:51 PM Wed)",
+    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (run ends 7 PM Fri)",
+    "County gauge feed generated 10:05 PM (Atherton Channel at Alameda de las Pulgas 10:00 PM; upstream of Caltrain rain gauge and stage 5:13 PM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
