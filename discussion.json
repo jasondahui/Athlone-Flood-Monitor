@@ -1,64 +1,68 @@
 {
-  "issued": "2026-12-03T13:25-08:00",
-  "next": "Only when a new storm shows up within 72 hours; NWS sees no real chance of rain through the middle of next week",
-  "headline": "The cold front has passed with about a quarter inch near the channel and no trouble on the street; no model shows meaningful rain over the next three days, so the dashboard is back to quiet.",
-  "outlook": "quiet",
+  "issued": "2026-12-17T19:25-08:00",
+  "next": "Around Friday morning, or sooner if Sunday's front trends wetter",
+  "headline": "A fast, windy cold front brings light rain to Athlone Terrace Sunday afternoon; models give 0.05 to 0.27 in for the wettest 3 hours, well below yard level, and it should fall near Sunday's low tide.",
+  "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "The storm is over. Wettest 3 hours left in any model is now 0.04 in or less (was 0.11 to 0.20 in this morning). Nothing on the horizon for the street."
+      "dir": "up",
+      "text": "New since the Dec 3 quiet note: a cold front Sunday. GFS now shows 0.27 in in its wettest 3 hours, just enough to count as a storm on the horizon, though still a light one for the street."
     },
     {
       "type": "models",
-      "text": "Rest of the 72 h: RRFS 0.04, NBM 0.04, ECMWF 0.03, HRRR and GFS 0.00 in for the wettest 3 hours. HRRR's 15-minute run has one lone 0.12 in shower near 2:30 PM that no other model supports."
+      "text": "Wettest 3 hours Sunday: GFS 0.27, RRFS 0.20, ECMWF 0.12, NBM 0.05 in. HRRR's run ends Saturday 4 PM, before the rain. GFS is the wet outlier; NWS expects up to a quarter inch."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Consensus about 0.04 in (middle of HRRR 0.00 x 1.25, RRFS 0.04, NBM 0.04): none. Even a passing heavy shower this afternoon would stay far below yard level."
+      "text": "Consensus about 0.05 in (middle of HRRR 0.00, RRFS 0.20, NBM 0.05): none. Even GFS's 0.27 in is far from the ~0.71 in garage level; a 0.40 in one-hour burst would change that."
+    },
+    {
+      "type": "timing",
+      "text": "Rain most likely about 2 to 7 PM Sunday, heaviest around 5 to 7 PM in RRFS and GFS. NBM and ECMWF keep light rain into Sunday night. Strong winds Sunday into Monday."
     },
     {
       "type": "tide",
-      "text": "Coastal Flood Advisory continues for the Bay shoreline through Wednesday Dec 9; Friday's 8:45 AM high runs about 9.7 ft on the Bay model. Channel back down to 0.25 ft after a small rise."
+      "text": "The burst lines up with Sunday's 3:43 PM low tide (-0.05 ft), which helps drainage. Bay model runs about 1 ft above predicted highs. Channel at 0.12 ft, far below county levels."
     },
     {
       "type": "action",
-      "text": "Nothing needed. Clear any leaves that the rain washed onto street drain grates this weekend. Expect cold mornings from Friday night."
+      "text": "Saturday: clear leaves off street drain grates and yard drains, and secure loose items before Sunday's wind. Expect very cold mornings from Monday."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "NWS San Francisco's 10:52 AM discussion says the cold front has pushed through the Bay Area. The pre-frontal rain band underperformed a bit, bringing about 1/10 to 1/4 inch to most of the region, and the rain has switched to fast-moving convective showers that will become more isolated this afternoon as cold, dry air filters in. Some showers are briefly heavy (one dropped more than 1/4 inch in under 30 minutes in San Francisco around 9:30 AM), and the thunder chance holds near 10%, best in the North Bay. Friday clears; Saturday is clear; the chance of rain Sunday is now under 10%, and an inside-slider pattern Monday and Tuesday means dry offshore winds with no real chance of rain. The constant is cold mornings from Friday night into next week, with Cold Weather Advisories expected.\n\nThe Coastal Flood Advisory for the San Francisco Bay shoreline was reissued at 10:36 AM and now runs until 2 PM Wednesday, Dec 9: up to 1.3 ft of inundation in low-lying areas near shorelines and tidal waterways at morning high tides, with up to 0.9 ft of surge. That affects the Bay's edge, not street flooding from rain."
+      "text": "NWS San Francisco's discussion (long term written 11:52 PM Wednesday, still current in the 6:50 PM Thursday issue) calls Saturday the calm before the storm. An anomalously deep upper trough arrives Sunday with a gale-force low and its cold front sweeping through Sunday into Monday. Strong southwest winds ahead of the front Sunday morning turn strong northwesterly behind it Sunday afternoon through Monday morning, with widespread gusts of 30 to 40 mph and 45 to 55 mph possible along the coast, in the hills and through gaps. NWS expects the rain to be light and beneficial, up to a quarter of an inch, because the air ahead of the front is dry and the system moves quickly from northwest to southeast. The bigger story is the cold: widespread cold to very cold conditions Sunday night through Wednesday, possibly the coldest since 1998.\n\nNWS also expects minor coastal flooding at high tide for San Francisco Bay shorelines starting Saturday, moderate Sunday through Tuesday, and major bayshore flooding by Wednesday. That is about the Bay's edge, not rain on the street. No NWS alert for the neighborhood is in effect yet."
     },
     {
       "title": "Model trends",
-      "text": "From 2 PM Thursday through the rest of each model's run, wettest 3 hours / total:\n• HRRR (11 AM run): 0.00 / 0.00 in hourly. Its 15-minute forecast has one isolated 0.12 in burst near 2:30 PM and a few hundredths tonight; with no other model showing it, treat that as a possible shower cell, not a trend.\n• RRFS (4 AM run): 0.04 / 0.06 in, mostly a light shower around 3 to 4 AM Friday.\n• NBM: 0.04 / 0.07 in, scattered hundredths this afternoon and evening.\n• ECMWF: 0.03 / 0.04 in, ending this afternoon.\n• GFS: 0.00 / 0.00 in.\nSince the 1:25 AM discussion the morning band played out about as forecast: model amounts for the day so far range from 0.17 in (HRRR, GFS) to 0.33 in (ECMWF), close to what the county gauge measured. Every model is now essentially dry from tonight on."
+      "text": "From 7 PM Thursday through 7 PM Sunday, wettest 3 hours / storm total through Sunday 11 PM:\n• GFS: 0.27 in (4 to 7 PM Sunday) / 0.31 in, peak hour 0.16 in at 6 PM.\n• RRFS (10 AM run): 0.20 in (4 to 7 PM Sunday) / 0.20 in, peak hour 0.10 in at 5 PM.\n• ECMWF: 0.12 in (2 to 5 PM Sunday) / 0.15 in, still a little rain at 11 PM.\n• NBM: 0.05 in (4 to 7 PM Sunday) / 0.19 in, spread as light rain from 11 AM Sunday into the night.\n• HRRR (5 PM run): dry through the end of its run at 4 PM Saturday; its 15-minute forecast is dry through Friday night.\nThe last discussion (Dec 3) was a quiet note after the previous front; this is the first rain any model has shown since. All four models that reach Sunday agree on the timing, mid to late Sunday afternoon, and on a light total. GFS and RRFS concentrate it into a short frontal band; NBM and ECMWF spread it out. The snapshot ends at 11 PM Sunday, so any rain after that is not counted."
     },
     {
       "title": "Tide and the channel",
-      "text": "Redwood City tides with NOAA's Bay model: tonight's high 6.3 ft at 8:37 PM, modeled about 8.0 ft (about 1.7 ft above the prediction). Friday high 8.5 ft at 8:45 AM, modeled about 9.7 ft near 9 AM (about 1.2 ft of surge). Saturday high 8.7 ft at 9:22 AM. With no rain in the forecast, these morning highs have nothing to slow down on the street.\n\nChannel at Alameda de las Pulgas: rose from its 0.13 ft dry-weather level to 0.45 ft at 10:30 AM with the frontal rain, and is back down to 0.25 ft at 1 PM (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.13 ft at 12:58 PM (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft). Both far below any county level."
+      "text": "Redwood City predicted tides: Friday high 7.8 ft at 6:49 AM, Saturday 8.2 ft at 7:32 AM, Sunday 8.7 ft at 8:16 AM, then a low of -0.05 ft at 3:43 PM and a 6.3 ft high at 10:14 PM. NOAA's Bay model has been running about 1.0 to 1.3 ft above the predictions at each high this week (Saturday morning modeled about 9.3 ft near 8 AM); it does not reach Sunday yet. The good news for the street is that Sunday's rain is timed for the afternoon low tide, so the channel should drain freely even with the surge.\n\nAtherton Channel at Alameda de las Pulgas: 0.12 ft at 7 PM, flat all day (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:14 PM (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft). Both at dry-weather levels."
     },
     {
       "title": "Current observations",
-      "text": "The county rain gauge upstream of Caltrain measured 0.24 in over the past 24 hours, with the heaviest hour 0.12 in around 10 AM and 0.04 in in the past hour (latest reading 1:08 PM). That is well under any dashboard threshold, and the channel barely responded."
+      "text": "Dry. The county rain gauge upstream of Caltrain shows 0.00 in over the past 24 hours (latest reading 5:14 PM), and no model had rain in the past day. Cold Weather Advisories are out tonight and Friday night for the interior valleys, not for the Peninsula bayside."
     },
     {
       "title": "Uncertainty",
-      "text": "Low. The only real wildcard is a brief heavy post-frontal shower this afternoon or early evening, like HRRR's isolated 2:30 PM cell; even that would be short-lived and well below the 0.40 in one-hour burst level. Beyond that, NWS and all five models agree on a dry stretch into the middle of next week."
+      "text": "Moderate on amounts, high on the outcome for the street. The spread is 0.05 to 0.27 in for the wettest 3 hours, and only GFS reaches the storm threshold. Fast fronts can carry a narrow, heavier band for under an hour; it would take about 0.40 in in one hour to push the street to yellow, which no model shows. HRRR and its 15-minute forecast will start covering Sunday on Friday's and Saturday's runs, and that is the best chance to see whether the frontal band sharpens. Remember HRRR has under-forecast big local bursts before."
     },
     {
       "title": "What to do",
-      "text": "• Nothing special needed for flooding.\n• Clear leaves and debris that today's rain washed onto street drain grates and yard drains, so they are ready for the next storm.\n• Bundle up for the cold mornings starting Friday night.\n• This discussion will update when a new storm appears within 72 hours."
+      "text": "• Saturday is the day to prepare: clear leaves and debris off street drain grates and yard drains.\n• Tie down or bring in patio furniture, bins and anything loose before Sunday's southwest then northwest winds.\n• Wind can knock out power, which can slow pumps; check that anything battery-backed is charged.\n• Cars can stay put; no move-out from the cul-de-sac is needed at these amounts.\n• Prepare for very cold mornings Monday through Wednesday.\n• Keep the page open Sunday afternoon; this discussion updates about twice a day until the front passes."
     }
   ],
   "sources": [
-    "Snapshot fetched 1:18 PM Thu Dec 3 (fresh run minutes before writing; the scheduled 11:45 AM snapshot was 93 minutes old): HRRR 11 AM run and its 15-minute forecast, RRFS 4 AM run, NBM, ECMWF and GFS via Open-Meteo",
-    "NWS San Francisco Area Forecast Discussion 10:52 AM Thu Dec 3 (short and long term 10:36 AM)",
-    "NWS alerts: Coastal Flood Advisory until 2 PM Wed Dec 9 (issued 10:36 AM Thu)",
-    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS",
-    "County gauge feed generated 1:15 PM (Atherton Channel at Alameda de las Pulgas 1:00 PM; upstream of Caltrain stage 12:58 PM, rain gauge 1:08 PM)",
+    "Snapshot fetched 7:18 PM Thu Dec 17 (fresh run minutes before writing; the scheduled snapshot was 3.6 hours old): HRRR 5 PM run and its 15-minute forecast, RRFS 10 AM run, NBM, ECMWF and GFS via Open-Meteo",
+    "NWS San Francisco Area Forecast Discussion 6:50 PM Thu Dec 17 (short term 1:47 PM Thu, long term 11:52 PM Wed)",
+    "NWS alerts for the neighborhood: none in effect",
+    "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (model through Saturday 1 PM)",
+    "County gauge feed generated 7:15 PM (Atherton Channel at Alameda de las Pulgas 7:00 PM; upstream of Caltrain stage and rain gauge 5:14 PM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
