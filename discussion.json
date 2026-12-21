@@ -1,68 +1,68 @@
 {
-  "issued": "2026-12-21T04:30-08:00",
-  "next": "Monday afternoon, once the morning showers end (likely a short quiet note), or sooner if any model reaches about 0.6 in in 3 hours, a 1-hour burst nears 0.40 in, or NWS adds a rain or flood alert for the neighborhood",
-  "headline": "The newest HRRR (2 AM run) drops its wet Monday morning almost entirely, from 0.50 to 0.07 in in its wettest 3 hours. RRFS is now the wettest model at 0.31 in, mostly from one heavy shower about 5 to 6 AM, but the consensus stays near 0.19 in and the rating stays none.",
+  "issued": "2026-12-21T07:25-08:00",
+  "next": "Late Monday morning, after the 9 AM high tide and HRRR's shower window (8 to 11 AM) have passed, or sooner if the county gauge shows a heavy hour, another model picks up the burst, or NWS adds a rain or flood alert for the neighborhood",
+  "headline": "The newest HRRR (5 AM run) brings back a single heavy shower, 0.50 in from 8 to 9 AM, right at the 9 AM high tide, but no other model and not even HRRR's own 15-minute forecast supports it; the consensus stays about 0.19 in and the rating stays none.",
   "outlook": "storm",
   "summary": [
     {
       "type": "change",
-      "dir": "down",
-      "text": "HRRR's wettest 3 hours fell from 0.50 to 0.07 in (2 AM run), removing the 6 to 9 AM showers on the rising tide. RRFS rose from 0.19 to 0.31 in. Consensus still about 0.19 in."
+      "dir": "up",
+      "text": "HRRR's wettest 3 hours jumped from 0.07 to 0.60 in (5 AM run), almost all of it one 0.50 in hour from 8 to 9 AM at high tide. Consensus unchanged at about 0.19 in."
     },
     {
       "type": "models",
-      "text": "Wettest 3 hours: RRFS 0.31, NBM 0.19, ECMWF 0.08, HRRR 0.07, GFS 0.07 (a copy of HRRR). RRFS is now the outlier, driven by a single 0.24 in hour."
+      "text": "Wettest 3 hours ahead: HRRR 0.60, GFS 0.60 (a copy of HRRR), NBM 0.19, RRFS 0.07, ECMWF 0.03. HRRR is the lone outlier; its 15-minute forecast has only about 0.15 in for that hour."
     },
     {
       "type": "risk",
       "level": "none",
-      "text": "Consensus 0.19 in (middle of HRRR 0.07×1.25 = 0.09, RRFS 0.31, NBM 0.19): none. Sidewalk needs about 0.61 in in 3 hours; garage about 0.71 in or a 0.40 in hour."
+      "text": "Consensus 0.19 in (middle of RRFS, NBM 0.19 and HRRR 0.60×1.25 = 0.74): none. HRRR alone would rate Yellow (garage). Sidewalk needs about 0.61 in in 3 hours; garage about 0.71 in or a 0.40 in hour."
     },
     {
       "type": "timing",
-      "text": "Showers on and off until late morning, heaviest 4 to 8 AM. RRFS's strongest shower is about 5 to 6 AM. Dry from Monday afternoon until the Christmas Eve front."
+      "text": "HRRR's shower cell 8 to 9 AM, then light showers to about 11 AM. NBM keeps light showers until about 1 PM. Dry from Monday afternoon until the Christmas Eve front."
     },
     {
       "type": "tide",
-      "text": "High tide 9:03 AM, Bay model about 10.4 ft at 9:12 AM, about 1.3 ft above prediction. Most rain falls before it. Channel 0.26 ft, far below Monitoring (3.18 ft)."
+      "text": "High tide 9:03 AM; Bay model about 10.4 ft at 9:12 AM, about 1.3 ft above prediction, so any 8 to 9 AM downpour drains slowly. Channel 0.25 ft, far below Monitoring (3.18 ft)."
     },
     {
       "type": "action",
-      "text": "No special steps this morning beyond keeping grates and yard drains clear. Cars can stay put. Watch for updates on the Christmas Eve storm, which arrives with the week's highest tides."
+      "text": "Before 8 AM: clear street drain grates and yard drains. Moving cars out of the low end of the cul-de-sac until about 10 AM is a cheap precaution. Photos if a downpour hits."
     }
   ],
   "sections": [
     {
       "title": "Synopsis",
-      "text": "What changed since the 1:25 AM discussion: the newest HRRR run (2 AM) has mostly let go of the wet Monday morning its 11 PM run showed. Its wettest 3 hours fell from 0.50 to 0.07 in, and its showers from 6 to 9 AM, which would have fallen on the rising tide, are gone. The newer RRFS run (10 PM Sunday) went the other way, from 0.19 to 0.31 in, almost all of it in one heavy shower about 5 to 6 AM. NBM and ECMWF are unchanged. The rating consensus stays about 0.19 in, and the rating stays none.\n\nNWS San Francisco (short and long term 12:55 AM, aviation 3:27 AM) says colder air keeps arriving on westerly to northwesterly winds with scattered to numerous showers, earlier reports of small hail and isolated thunderstorms, and MVFR to possibly IFR in passing moderate to heavy showers. Winds should turn northwesterly this afternoon, cutting the shower chances, while high pressure builds in through Tuesday. Dry, very cold weather follows, with the coldest mornings Tuesday through Thursday.\n\nGlobal models still agree on a rapidly strengthening Gulf of Alaska low sending a strong cold front with rain and wind Christmas Eve into Christmas morning, possibly weakening as it arrives, and another chance of rain and wind late Friday and Saturday.\n\nAlerts for the neighborhood: the bayshore Coastal Flood Advisory (until noon Wednesday, up to 2 ft of inundation in low-lying areas near shorelines and tidal waterways) and Coastal Flood Watch (Wednesday noon through 3 PM Saturday, up to 2.6 ft) continue, and a Cold Weather Advisory runs from 11 PM Monday to 9 AM Tuesday. No rain or flood alert is in effect for the street."
+      "text": "What changed since the 4:30 AM discussion: the newest HRRR run (5 AM) swung back to a wet morning. Its wettest 3 hours went from 0.07 to 0.60 in, and almost all of that is a single 0.50 in hour from 8 to 9 AM, timed right on the 9:03 AM high tide. No other model supports that hour: RRFS (still its 10 PM Sunday run) has 0.01 in then, NBM 0.05 in and ECMWF under 0.01 in, and HRRR's own 15-minute forecast puts only about 0.15 in in that hour. GFS again copies HRRR hour by hour. RRFS's heavy 5 to 6 AM shower from the last discussion did not happen as forecast (the county gauge recorded about 0.08 in that hour). The rating consensus stays about 0.19 in, now set by NBM, and the rating stays none.\n\nNWS San Francisco has no new discussion since 3:27 AM: colder air keeps arriving on westerly to northwesterly winds with scattered to numerous showers, earlier reports of small hail and isolated thunderstorms, and MVFR to possibly IFR in passing moderate to heavy showers. Winds turn northwesterly this afternoon, cutting shower chances, and high pressure builds through Tuesday. The coldest mornings are Tuesday through Thursday. A strong cold front still looks to bring rain and wind Christmas Eve into Christmas morning, possibly weakening as it arrives, with another chance late Friday and Saturday.\n\nAlerts for the neighborhood (reissued 5:40 AM): Coastal Flood Advisory until noon Wednesday (up to 2 ft of inundation in low-lying areas near shorelines and tidal waterways) and Coastal Flood Watch from Wednesday afternoon through Saturday afternoon (up to 2.6 ft). A Cold Weather Advisory runs 11 PM Monday to 9 AM Tuesday. No rain or flood alert is in effect for the street."
     },
     {
       "title": "Model trends",
-      "text": "Wettest 3 hours / storm total over the next 72 hours (from 4 AM Monday):\n• HRRR (2 AM Monday run; series ends 10 PM Tuesday): 0.07 in (about 4 to 7 AM; 0.06 in from 4 to 5 AM) / 0.09 in. Was 0.50 in. Only a trace after 7 AM.\n• RRFS (10 PM Sunday run, replacing the 4 PM run): 0.31 in (about 4 to 7 AM; 0.24 in from 5 to 6 AM and 0.06 in from 6 to 7 AM) / 0.39 in, with a few light hundredths 8 to 11 AM. Was 0.19 in.\n• NBM: 0.19 in (about 5 to 8 AM; 0.08, 0.06 and 0.05 in) / 0.39 in, as steady light showers through about 11 AM. Was 0.16 in.\n• ECMWF: 0.08 in (about 4 to 7 AM, under 0.03 in an hour) / 0.18 in. Unchanged.\n• GFS: 0.07 in / 0.09 in, identical to HRRR hour by hour, so not independent support.\nHRRR's 15-minute forecast agrees with its hourly run: about 0.10 in in total from 4:15 AM on, with no 15 minutes above 0.04 in (the strongest about 7 to 7:15 AM). Every model ends the rain by early afternoon and keeps Tuesday and Wednesday dry; the hourly models end before the Christmas Eve front."
+      "text": "Wettest 3 hours / total for the next 72 hours (from 7 AM Monday):\n• HRRR (5 AM Monday run; series ends 4 AM Wednesday): 0.60 in (8 to 11 AM: 0.50, 0.07 and 0.03 in) / 0.60 in. Was 0.07 in. This run also had 0.20 in from 6 to 7 AM, but the county gauge recorded only about 0.04 in.\n• HRRR 15-minute forecast: about 0.15 in from 8 to 9 AM, with the strongest 15 minutes 0.13 in ending 9:00 AM and 0.06 in ending 9:15 AM, then a few hundredths to 11 AM. So HRRR's own finer-scale output is about a third of its hourly number.\n• RRFS (10 PM Sunday run, unchanged): 0.07 in (8 to 11 AM) / 0.07 in. Its 5 to 6 AM shower is now in the past.\n• NBM: 0.19 in (10 AM to 1 PM; 0.07, 0.05 and 0.07 in) / 0.31 in, as steady light showers into early afternoon. Was 0.19 in.\n• ECMWF: 0.03 in / 0.08 in. Was 0.08 in.\n• GFS: 0.60 in / 0.60 in, identical to HRRR, so not independent support.\nAll models are dry from mid-afternoon Monday through early Thursday."
     },
     {
       "title": "Tide and the channel",
-      "text": "Redwood City predicted tides: Monday high 9.07 ft at 9:03 AM, low -0.83 ft at 4:37 PM, high 6.62 ft at 11:16 PM; Tuesday high 9.38 ft at 9:53 AM; Wednesday high 9.58 ft at 10:45 AM; Thursday (Christmas Eve) high 9.61 ft at 11:37 AM.\n\nNOAA's Bay model (now through 1 AM Wednesday) runs about 1 to 1.5 ft above prediction: about 10.4 ft at 9:12 AM Monday (about 1.3 ft above), about 0.6 ft near Monday afternoon's low (about 1.5 ft above), and about 10.4 ft near 10 AM Tuesday (about 1 ft above). NWS's advisory has San Francisco's morning high tides 1.8 to 2.6 ft above normal through the weekend, including 1 to 1.5 ft of surge, highest Thursday.\n\nWith the HRRR's 6 to 9 AM showers gone, the overlap between rain and the high tide has shrunk. RRFS's heavy shower about 5 to 6 AM would fall while the tide is still mid-level (Bay model about 5.3 ft at 5 AM, 6.7 ft at 6 AM), when the channel drains reasonably well. NBM's light showers continue toward the 9 AM high, but at under 0.08 in an hour.\n\nAtherton Channel at Alameda de las Pulgas: 0.26 ft at 4 AM, after a brief 0.34 ft at 2:25 AM (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.10 ft at 3:42 AM, after a brief 0.31 ft at 2:43 AM (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft). Both far below any county level."
+      "text": "Redwood City predicted tides: Monday high 9.07 ft at 9:03 AM, low -0.83 ft at 4:37 PM, high 6.62 ft at 11:16 PM; Tuesday high 9.38 ft at 9:53 AM; Wednesday high 9.58 ft at 10:45 AM; Thursday (Christmas Eve) high 9.61 ft at 11:37 AM.\n\nNOAA's Bay model (through 1 AM Wednesday) runs about 1 to 1.3 ft above prediction: about 9.5 ft at 8 AM, 10.4 ft at 9:12 AM Monday (about 1.3 ft above), a lowest of about 0.2 ft at 5:24 PM (predicted low -0.83 ft at 4:37 PM) and about 10.4 ft at 10:06 AM Tuesday (about 1.1 ft above). NWS has San Francisco's morning high tides 1.8 to 2.6 ft above normal through Saturday, including 1 to 1.5 ft of surge, highest Thursday.\n\nThis is the timing worry: if HRRR's 8 to 9 AM cell does form overhead, it falls on the top of the high tide, when the channel drains slowest and water at the grates lingers.\n\nAtherton Channel at Alameda de las Pulgas: 0.25 ft at 7 AM, steady at 0.24 to 0.26 ft since 4 AM (Monitoring 3.18 ft, Watch 4.6 ft, Warning 5.65 ft). Upstream of Caltrain: 0.07 ft at 5:14 AM (Monitoring 2.8 ft, Watch 4.1 ft, Warning 5.5 ft). Both far below any county level."
     },
     {
       "title": "Current observations",
-      "text": "Showers have been light. The county rain gauge upstream of Caltrain has 0.20 in for the past 24 hours, 0.12 in in the past 6 hours, 0.04 in in the past 3 hours and nothing in the latest hour (through 2:32 AM; no newer rain report in the feed). Atherton Channel has wiggled between about 0.2 and 0.34 ft with each passing shower and is at 0.26 ft."
+      "text": "Showers have stayed light. The county rain gauge upstream of Caltrain has 0.32 in for the past 24 hours, 0.16 in in the past 6 hours and 0.12 in in the past 3 hours: about 0.08 in from 5 to 6 AM and 0.04 in from 6 to 7 AM, with the last tip at 6:12 AM and nothing in the half hour before the 7:10 AM feed. The channel has barely moved."
     },
     {
       "title": "Uncertainty",
-      "text": "Low to moderate for this morning, low after that. The models now disagree in the other direction: RRFS is the wet one, and its 0.31 in rests almost entirely on a single 0.24 in hour that no other model supports, so it reads as one possible heavy shower cell rather than a trend; RRFS has also tended to over-intensify convective showers. Even taken at face value it stays well short of the sidewalk level (about 0.61 in) and the 0.40 in 1-hour level. HRRR has under-forecast big local bursts here by about 3 times, but tripling its 0.07 in still gives only about 0.2 in. In this unstable cold air with hail and isolated thunderstorms around, a brief downpour could still pond water at the grates for a few minutes.\n\nThe bigger question this week remains Christmas Eve into Christmas Day, when the next front arrives during the Coastal Flood Watch's highest tides; the hourly models in this snapshot end before then."
+      "text": "Low to moderate for the next few hours, low after that. HRRR's 0.50 in hour is a single isolated hour that no other model supports and that HRRR's own 15-minute forecast cuts to about 0.15 in, so it reads as one possible heavy shower cell, not a trend. HRRR also over-forecast the 6 to 7 AM hour in this run (0.20 in forecast, about 0.04 in measured). On the other side, HRRR has under-forecast big local bursts here by about 3 times, and this cold, unstable air has produced hail and isolated thunderstorms, so a brief downpour somewhere nearby is plausible. Whether it lands on the street is the uncertainty. If it does, at high tide, a 0.4 to 0.5 in hour could pond water past the sidewalk for a while; if not, the morning stays well below any level.\n\nThe bigger question this week remains Christmas Eve into Christmas Day, when the next front arrives during the Coastal Flood Watch's highest tides; the hourly models in this snapshot barely reach it."
     },
     {
       "title": "What to do",
-      "text": "• This morning: nothing special beyond keeping street drain grates and yard drains clear of leaves. Cars can stay put.\n• If a heavy shower or hail comes through, timestamped photos of the street and grates help calibrate the dashboard.\n• Avoid low bayshore roads, trails and parking near the morning high tides all week, and never walk or drive through moving water.\n• Prepare for very cold mornings Monday night through Thursday: protect pipes, plants and pets.\n• Watch for updates on the Christmas Eve storm, which arrives with the week's highest tides."
+      "text": "• Before 8 AM: clear street drain grates and yard drains of leaves.\n• Moving cars out of the low end of the cul-de-sac until about 10 AM is a low-cost precaution if you'd rather not take the chance; the consensus does not call for it.\n• Keep the page open 8 to 10 AM. If a heavy shower or hail comes through, timestamped photos of the street and grates help calibrate the dashboard.\n• Never walk or drive through moving water, and avoid low bayshore roads, trails and parking near the morning high tides all week.\n• Prepare for very cold mornings Monday night through Thursday: protect pipes, plants and pets.\n• Watch for updates on the Christmas Eve storm, which arrives with the week's highest tides."
     }
   ],
   "sources": [
-    "Snapshot fetched 4:18 AM Mon Dec 21 (a fresh run requested by this update; minutes old when this was written): HRRR 2 AM Monday run and its 15-minute forecast, RRFS 10 PM Sunday run, NBM, ECMWF and GFS via Open-Meteo",
+    "Snapshot fetched 7:19 AM Mon Dec 21 (a fresh run requested by this update; minutes old when this was written): HRRR 5 AM Monday run and its 15-minute forecast, RRFS 10 PM Sunday run, NBM, ECMWF and GFS via Open-Meteo",
     "NWS San Francisco Area Forecast Discussion 3:27 AM Mon Dec 21 (aviation 3:27 AM; marine 3:23 AM; short and long term 12:55 AM; key messages and beaches 9:48 PM Sun Dec 20)",
-    "NWS alerts for the neighborhood: Coastal Flood Advisory (until noon Wed Dec 23) and Coastal Flood Watch (noon Wed Dec 23 to 3 PM Sat Dec 26), issued 9:38 PM Sun Dec 20; Cold Weather Advisory (11 PM Mon Dec 21 to 9 AM Tue Dec 22)",
+    "NWS alerts for the neighborhood: Coastal Flood Advisory (until noon Wed Dec 23) and Coastal Flood Watch (noon Wed Dec 23 to 3 PM Sat Dec 26), reissued 5:40 AM Mon Dec 21; Cold Weather Advisory (11 PM Mon Dec 21 to 9 AM Tue Dec 22)",
     "NOAA Tides & Currents 9414523 predictions + SF Bay OFS (model through 1 AM Wednesday)",
-    "County gauge feed generated 4:11 AM (Atherton Channel at Alameda de las Pulgas 4:00 AM; upstream of Caltrain stage 3:42 AM, rain gauge 2:32 AM)",
+    "County gauge feed generated 7:10 AM (Atherton Channel at Alameda de las Pulgas 7:00 AM; upstream of Caltrain stage 5:14 AM, rain gauge last tip 6:12 AM)",
     "Written automatically by Claude from public data — not an official forecast; follow NWS and SMC Alert."
   ]
 }
