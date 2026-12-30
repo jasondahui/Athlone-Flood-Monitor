@@ -201,7 +201,7 @@
         <div class="space-y-2">
             <h3 class="font-semibold text-slate-200">Which storms are in the library</h3>
             <ul class="list-disc pl-5 space-y-1 text-xs text-slate-400">
-                <li>Storm boundaries: any hour with at least 0.02 in of rain at any of the three gauges, or a channel level of 2.8 ft or more, counts as storm activity. A dry gap of more than 6 hours ends a storm; until then it shows as "in progress" and isn't used to set thresholds. Each storm's window runs from 6 hours before its first active hour to 7 hours after its last.</li>
+                <li>Storm boundaries: any hour with at least 0.05 in of rain at any of the three gauges (more than one 0.04 in bucket tip, so scattered drizzle doesn't count), or a channel level of 2.8 ft or more, counts as storm activity. A gap of more than 6 hours without activity ends a storm. A storm shows as "in progress" from its first active hour and isn't used to set thresholds until it ends; once it ends it's kept only if it reached 0.25 in total, 0.15 in in 3 hours, or 2.8 ft in the channel. Each storm's window runs from 6 hours before its first active hour to 7 hours after its last.</li>
                 <li>Built-in storms (Sep 2022 to Oct 2026): every storm with a channel peak of at least 4.1 ft (county Watch) or a peak 3-hour rain total of at least 0.5 in, plus any storm with a documented street outcome.</li>
                 <li>New storms are logged automatically when the page opens, looking back up to 14 days, if they have at least 0.25 in of total rain, at least 0.15 in in 3 hours, or a channel peak of at least 2.8 ft.</li>
             </ul>
@@ -249,6 +249,7 @@
         </div>
         <details class="text-xs text-slate-500"><summary class="cursor-pointer text-slate-400">Version <span id="appVersion"></span>: change history</summary>
             <ul class="list-disc pl-5 mt-1 space-y-0.5">
+                <li><b>2.49</b> (Dec 30, 2026): storms in a series are logged separately: an hour counts as rainy only above one 0.04 in bucket tip, so drizzle between storms no longer joins them; an active storm is tracked from its first rainy hour; long events logged under the old rule are split, and their label goes to the storm with the hardest 3 hours.</li>
                 <li><b>2.48</b> (Nov 19, 2026): fix: a storm starting within about 13 hours after a library storm was treated as part of it and not logged (missed the early Nov 19 rain).</li>
                 <li><b>2.47</b> (Nov 19, 2026): storm library baseline updated for everyone: Nov 13, Nov 15 and Nov 18, 2026 added (with archived HRRR); Nov 18 labeled Garage; Dec 24, 2025 relabeled Garage +. Storms a browser logged itself are hidden once they're in the library.</li>
                 <li><b>2.46</b> (Nov 19, 2026): warning on the graph when its forecast is old or a saved copy; saved backup forecast limited to 3 h (was 12 h); status line shows which HRRR run is used; refreshes after the computer wakes from sleep.</li>
@@ -312,7 +313,7 @@ const TZ = 'America%2FLos_Angeles';
 const GATE_DATE = '2024-11-01';          // county flap gate installed Nov 2024
 const NAVD_OFFSET = 1.18;                // NOAA 9414523: NAVD88 = MLLW − 1.18 ft
 const STREET_NAVD = 21;                  // USGS 3DEP ground elevation on Athlone Way
-const VERSION = '2.48 (Nov 19, 2026)';
+const VERSION = '2.49 (Dec 30, 2026)';
 // Text size: the page is rem-based, so one root percentage scales everything; the chart and map follow it
 const uiScale = () => (storageGet('athlone_textsize', 115)) / 100;
 function applyTextSize() {
@@ -341,6 +342,10 @@ const BURST_1H = 0.40, BIG_MISS = 3;   // measured 1-h burst that raises the rat
 const LV_MIN_GAP = { yard: 0.05, garage: 0.05, garageplus: 0.05, structure: 0.25 };
 const LEVEL_TEXT = { unknown: "don't know", none: 'none: street wet, sidewalk dry', sidewalk: 'sidewalk: water covers the sidewalk', yard: 'yard: past the sidewalk, short of the garage door', garage: 'garage: reaches the garage door', garageplus: 'garage +: above the garage door base, not inside', structure: 'structure: water inside' };
 const MIN_EVENT = { total: 0.25, r3: 0.15, stage: 2.8 };           // what counts as a storm worth logging
+// An hour counts as rainy only above one bucket tip (the Caltrain gauge reports in 0.04 in tips), so scattered drizzle
+// between storms doesn't chain a series of storms into one long event. A gap of more than STORM_GAP_H rainy-free hours
+// (and channel below Monitoring) separates two storms.
+const WET_HOUR = 0.05, STORM_GAP_H = 6;
 
 // =================================================================
 // STORM LIBRARY: measured hourly data, local hour bins starting at `start`
@@ -1074,32 +1079,51 @@ function renderLibrary() {
 function detectStorms(multi, nowMs, dataAt = nowMs) {   // dataAt: when the gauge data was fetched (a saved copy can't prove the rain stopped)
     const bins = multi[IEM_STATION] || {};
     const hours = [...new Set(Object.values(multi).flatMap(o => Object.keys(o).map(Number)))].sort((a, b) => a - b);
-    const marks = hours.filter(h => Object.values(multi).some(o => (o[h]?.rain || 0) >= 0.02) || (bins[h]?.stage ?? 0) >= MIN_EVENT.stage);
+    const marks = hours.filter(h => Object.values(multi).some(o => (o[h]?.rain || 0) >= WET_HOUR - 1e-9) || (bins[h]?.stage ?? 0) >= MIN_EVENT.stage);
     const groups = [];
-    marks.forEach(h => { const g = groups[groups.length - 1]; if (g && h - g.last <= 6 * 3600000) g.last = h; else groups.push({ first: h, last: h }); });
+    marks.forEach(h => { const g = groups[groups.length - 1]; if (g && h - g.last <= STORM_GAP_H * 3600000) g.last = h; else groups.push({ first: h, last: h }); });
     return groups.map(g => {
         const start = g.first - 6 * 3600000, end = Math.min(g.last + 7 * 3600000, floorHour(nowMs) + 3600000);
         const n = Math.round((end - start) / 3600000), stage = [], hrs = [];
         for (let i = 0; i < n; i++) { const h = start + i * 3600000; hrs.push(h); stage.push(bins[h]?.stage ?? null); }
         const pick = chooseRain(multi, hrs), rain = pick.rain;
         const total = rain.reduce((s, v) => s + v, 0), r3 = Math.max(0, ...rolling(rain, 3)), smax = Math.max(0, ...stage.filter(v => v != null));
-        return { start, n, rain, stage, total, r3, smax, rainSource: pick.source, done: dataAt - g.last > 6 * 3600000 };
-    }).filter(e => e.total >= MIN_EVENT.total || e.r3 >= MIN_EVENT.r3 || e.smax >= MIN_EVENT.stage);
+        return { start, n, rain, stage, total, r3, smax, first: g.first, last: g.last, rainSource: pick.source, done: dataAt - g.last > STORM_GAP_H * 3600000 };
+    // a storm still in progress is tracked from its first rainy hour; once it's over, it's kept only if it was big enough
+    }).filter(e => !e.done || e.total >= MIN_EVENT.total || e.r3 >= MIN_EVENT.r3 || e.smax >= MIN_EVENT.stage);
 }
 
 async function scanForStorms(multi, fromMs, dataAt = Date.now()) {
     const nowMs = Date.now();
     const found = detectStorms(multi, nowMs, Math.min(nowMs, dataAt));
     const libSpans = Object.values(LIB_DATA).map(d => [parseLocal(d.start).getTime(), parseLocal(d.start).getTime() + d.rain.length * 3600000]);
-    const events = getAutoEvents();
+    let events = getAutoEvents();
     let added = 0;
+    // Storms logged under the old rule (any 0.02 in hour counted) could chain several storms into one long event. If one
+    // logged event now holds two or more separate storms, replace it with them, and give its label to the storm with the
+    // hardest 3 hours (the label records the worst the street saw).
+    const labels0 = getLabels();
+    events = events.filter(e => {
+        if (e.kind !== 'auto') return true;
+        const a = parseLocal(e.start).getTime(), b = a + e.rain.length * 3600000;
+        const inside = found.filter(f => f.first >= a && f.last < b);
+        if (inside.length < 2) return true;
+        if (labels0[e.id]) {
+            const top = inside.reduce((x, y) => (y.r3 > x.r3 ? y : x));
+            const topId = 'auto-' + localIso(new Date(top.first));
+            if (labels0[topId] == null) labels0[topId] = labels0[e.id];
+            delete labels0[e.id];
+            storageSet('athlone_labels2', labels0);
+        }
+        return false;
+    });
     for (const f of found) {
         // already in the library? Compare only this storm's rainy hours (not its 6 h lead-in and 7 h tail), so a new storm that
         // starts a few hours after a library storm's tail isn't mistaken for it
         const coreA = f.start + 6 * 3600000, coreB = Math.max(coreA + 3600000, f.start + (f.n - 7) * 3600000);
         if (libSpans.some(([a, b]) => coreA < b && coreB > a)) continue;
-        const id = 'auto-' + localIso(new Date(f.start + 6 * 3600000));
-        const prev = events.find(e => e.id === id || (parseLocal(e.start).getTime() <= f.start + 6 * 3600000 && parseLocal(e.start).getTime() + e.rain.length * 3600000 >= f.start + 6 * 3600000));
+        const id = 'auto-' + localIso(new Date(f.first));
+        const prev = events.find(e => e.id === id || (parseLocal(e.start).getTime() <= f.first && parseLocal(e.start).getTime() + e.rain.length * 3600000 >= f.first));
         if (prev && prev.status === 'complete' && prev.tide?.some(v => v != null)) continue;
         const tb = await fetchTideRange(f.start, f.start + f.n * 3600000).catch(() => ({}));
         const tide = Array.from({ length: f.n }, (_, i) => tb[hourKey(localIso(new Date(f.start + i * 3600000)))] ?? null);
